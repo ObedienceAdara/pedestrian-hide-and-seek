@@ -1,0 +1,23 @@
+{
+  "note": "Cross-play matrix. Hider rows x seeker columns, deterministic argmax, 5v5, randomized prop jitter. Same episode seed block per cell (seed + 1000*cell_index).",
+  "episodes": 16,
+  "seed": 0,
+  "team_sizes": [5, 5],
+  "comm": true,
+  "batch": 8,
+  "out": "data/eval/final_matrix.json",
+  "hider": {
+    "scripted": "scripted",
+    "random": "random",
+    "bc": "data/policies/bc_hider.npz",
+    "ppo_stage1": "data/train/c1_hider/exports/final_hider.npz",
+    "ppo_sp": "data/train/sp_comm/exports/final_hider.npz"
+  },
+  "seeker": {
+    "scripted": "scripted",
+    "random": "random",
+    "bc": "data/policies/bc_seeker.npz",
+    "ppo_stage1": "data/train/c1_seeker/exports/final_seeker.npz",
+    "ppo_sp": "data/train/sp_comm/exports/final_seeker.npz"
+  }
+}

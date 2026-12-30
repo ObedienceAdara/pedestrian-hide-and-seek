@@ -1,0 +1,111 @@
+{
+  "schema": "pedestrian_colab_bundle_v1",
+  "bundle": "hide_seek_colab_bundle.zip",
+  "bytes": 1571301,
+  "sha256": "ebacf9c39082a220099fcbdf8faabce128c46271b7e72d729ac13d0482eced2b",
+  "prefix": "pedestrian-hide-and-seek",
+  "included_bc": true,
+  "n_files": 20,
+  "files": [
+    {
+      "path": "pedestrian-hide-and-seek/lib/arena_common/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c14"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/lib/arena_common/core.py",
+      "bytes": 52207,
+      "sha256": "7873e879afc0f2a2"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/lib/arena_common/navigation.py",
+      "bytes": 3787,
+      "sha256": "13a343f5e2f41bd2"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/lib/arena_common/policy_runtime.py",
+      "bytes": 10744,
+      "sha256": "f9f27689003f25ff"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/lib/arena_common/scripted.py",
+      "bytes": 25212,
+      "sha256": "fa7e30c3ddf4c4b7"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/lib/arena_common/spec.py",
+      "bytes": 8261,
+      "sha256": "fa41c7e4ed30568b"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/training/bc_warmstart.py",
+      "bytes": 11291,
+      "sha256": "3b765b575b89554a"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/training/evaluate.py",
+      "bytes": 11000,
+      "sha256": "ed3a892cd48eb985"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/training/eval_matrix.py",
+      "bytes": 7620,
+      "sha256": "729eeeaea25d6a42"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/training/fast_env.py",
+      "bytes": 6454,
+      "sha256": "c8d819c13a349416"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/training/models.py",
+      "bytes": 10924,
+      "sha256": "daf44dc57639c025"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/training/train_mappo.py",
+      "bytes": 36778,
+      "sha256": "2d27061702236270"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/training/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c14"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/tests/test_core.py",
+      "bytes": 30087,
+      "sha256": "97b833b831340c43"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/tests/test_models.py",
+      "bytes": 5136,
+      "sha256": "59ee7f13be241f81"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/configs/eval_matrix.json",
+      "bytes": 772,
+      "sha256": "39a0016e33cc65b8"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/data/policies/bc_hider.npz",
+      "bytes": 1400727,
+      "sha256": "d270d1ce2f8fcb09"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/data/policies/bc_seeker.npz",
+      "bytes": 1400735,
+      "sha256": "024e4bb7d071655a"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/colab/hide_seek_colab.ipynb",
+      "bytes": 16711,
+      "sha256": "67f661a7f59e5965"
+    },
+    {
+      "path": "pedestrian-hide-and-seek/COLAB_README.md",
+      "bytes": 898,
+      "sha256": "670b337c65cece2f"
+    }
+  ]
+}

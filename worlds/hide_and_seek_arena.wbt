@@ -1,0 +1,607 @@
+#VRML_SIM R2027a utf8
+# Generated deterministically by tools/generate_arena_world.py - do not hand-edit.
+# Pedestrian hide-seek-build-breach arena: 9 m x 9 m, 10 stock Pedestrians
+# (5 hiders orange, 5 seekers cyan), 16 movable props, fixed walls and a 1.2 m loft.
+# Rules run in the supervisor controller (lib/arena_common/core.py).  The
+# Pedestrians are visual avatars driven by the supervisor (no embedded brain).
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/humans/pedestrian/protos/Pedestrian.proto"
+
+WorldInfo {
+  info [
+    "Pedestrian hide-seek-build-breach arena (RL benchmark visual front-end)"
+    "9.0 m x 9.0 m enclosed floor, 1.8 m walls, 16 movable props (crates, ramps, ladders, barrels, cones)."
+    "5 hiders (orange shirts) build shelters/lofts and mortify props for 10 s; 5 seekers (cyan shirts) breach."
+    "All logic is executed by the arena_supervisor controller using lib/arena_common/core.py."
+  ]
+  title "Pedestrian Hide-and-Seek Arena"
+  basicTimeStep 25
+}
+Viewpoint {
+  orientation 0.805748 0.592259 0 1.03609
+  position 8.6 -11.5 9.2
+  fieldOfView 0.85
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  name "arena_floor"
+  floorSize 9.6 9.6
+  floorTileSize 1.0 1.0
+  floorAppearance PBRAppearance {
+    baseColor 0.62 0.65 0.68
+    roughness 0.95
+    metalness 0
+  }
+  wallThickness 0.12
+  wallHeight 1.8
+  wallAppearance PBRAppearance {
+    baseColor 0.10 0.14 0.20
+    roughness 0.6
+    metalness 0.05
+  }
+}
+
+# ---------------------------------------------------------------- floor markers
+
+Solid {
+  translation -3.6 3.6 0.006
+  name "marker_hiding_zone_nw"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.95 0.55 0.1 roughness 0.95 metalness 0.0 }
+      geometry Cylinder { height 0.004 radius 0.8 }
+    }
+  ]
+}
+
+Solid {
+  translation 3.6 3.6 0.006
+  name "marker_hiding_zone_ne"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.95 0.55 0.1 roughness 0.95 metalness 0.0 }
+      geometry Cylinder { height 0.004 radius 0.8 }
+    }
+  ]
+}
+
+Solid {
+  translation -3.6 -3.6 0.006
+  name "marker_hiding_zone_sw"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.95 0.55 0.1 roughness 0.95 metalness 0.0 }
+      geometry Cylinder { height 0.004 radius 0.8 }
+    }
+  ]
+}
+
+Solid {
+  translation 3.6 -3.6 0.006
+  name "marker_hiding_zone_se"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.95 0.55 0.1 roughness 0.95 metalness 0.0 }
+      geometry Cylinder { height 0.004 radius 0.8 }
+    }
+  ]
+}
+
+Solid {
+  translation 0 3.62 1.206
+  name "marker_hiding_zone_loft"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.98 0.72 0.2 roughness 0.95 metalness 0.0 }
+      geometry Cylinder { height 0.004 radius 0.8 }
+    }
+  ]
+}
+
+Solid {
+  translation 0 -3.9 0.006
+  name "marker_seeker_spawn_pad"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.08 0.45 0.85 roughness 0.95 metalness 0.0 }
+      geometry Box { size 4.6 0.7 0.004 }
+    }
+  ]
+}
+
+Solid {
+  translation -3.6 3.6 0.006
+  name "marker_hider_1_spawn"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.98 0.6 0.15 roughness 0.95 metalness 0.0 }
+      geometry Cylinder { height 0.004 radius 0.28 }
+    }
+  ]
+}
+
+Solid {
+  translation 3.6 3.6 0.006
+  name "marker_hider_2_spawn"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.98 0.6 0.15 roughness 0.95 metalness 0.0 }
+      geometry Cylinder { height 0.004 radius 0.28 }
+    }
+  ]
+}
+
+Solid {
+  translation -3.6 -3.6 0.006
+  name "marker_hider_3_spawn"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.98 0.6 0.15 roughness 0.95 metalness 0.0 }
+      geometry Cylinder { height 0.004 radius 0.28 }
+    }
+  ]
+}
+
+Solid {
+  translation 3.6 -3.6 0.006
+  name "marker_hider_4_spawn"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.98 0.6 0.15 roughness 0.95 metalness 0.0 }
+      geometry Cylinder { height 0.004 radius 0.28 }
+    }
+  ]
+}
+
+Solid {
+  translation 0 2.55 0.006
+  name "marker_hider_5_spawn"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.98 0.6 0.15 roughness 0.95 metalness 0.0 }
+      geometry Cylinder { height 0.004 radius 0.28 }
+    }
+  ]
+}
+
+Solid {
+  translation 0 2.55 0.006
+  name "marker_loft_access"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.92 0.86 0.62 roughness 0.95 metalness 0.0 }
+      geometry Box { size 3.4 0.5 0.004 }
+    }
+  ]
+}
+
+
+# ---------------------------------------------------------------- fixed obstacles
+
+Solid {
+  translation -2.2 1.2 0.9
+  name "env_west_wall"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.16 0.22 0.32 roughness 0.75 metalness 0.02 }
+      geometry Box { size 0.25 1.8 1.8 }
+    }
+  ]
+}
+
+Solid {
+  translation 2.2 1.2 0.9
+  name "env_east_wall"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.16 0.22 0.32 roughness 0.75 metalness 0.02 }
+      geometry Box { size 0.25 1.8 1.8 }
+    }
+  ]
+}
+
+Solid {
+  translation 0 0.2 0.7
+  name "env_center_block"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.5 0.3 0.18 roughness 0.75 metalness 0.02 }
+      geometry Box { size 0.9 0.9 1.4 }
+    }
+  ]
+}
+
+Solid {
+  translation -1.6 -1.6 0.375
+  name "env_sw_cover"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.32 0.38 0.44 roughness 0.75 metalness 0.02 }
+      geometry Box { size 1.4 0.25 0.75 }
+    }
+  ]
+}
+
+Solid {
+  translation 1.6 -1.6 0.375
+  name "env_se_cover"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.32 0.38 0.44 roughness 0.75 metalness 0.02 }
+      geometry Box { size 1.4 0.25 0.75 }
+    }
+  ]
+}
+
+Solid {
+  translation -2.9 2.2 0.9
+  name "env_nw_wall"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.16 0.22 0.32 roughness 0.75 metalness 0.02 }
+      geometry Box { size 0.25 1 1.8 }
+    }
+  ]
+}
+
+Solid {
+  translation 2.9 2.2 0.9
+  name "env_ne_wall"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.16 0.22 0.32 roughness 0.75 metalness 0.02 }
+      geometry Box { size 0.25 1 1.8 }
+    }
+  ]
+}
+
+Solid {
+  translation 0 3.625 0.6
+  name "env_loft"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.62 0.52 0.38 roughness 0.75 metalness 0.02 }
+      geometry Box { size 4 1.25 1.2 }
+    }
+  ]
+}
+
+Solid {
+  translation -1.7 3.15 0.55
+  name "env_loft_leg_w_s"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.3 0.25 0.2 roughness 0.75 metalness 0.02 }
+      geometry Box { size 0.12 0.12 1.1 }
+    }
+  ]
+}
+
+Solid {
+  translation -1.7 4.1 0.55
+  name "env_loft_leg_w_n"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.3 0.25 0.2 roughness 0.75 metalness 0.02 }
+      geometry Box { size 0.12 0.12 1.1 }
+    }
+  ]
+}
+
+Solid {
+  translation 1.7 3.15 0.55
+  name "env_loft_leg_e_s"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.3 0.25 0.2 roughness 0.75 metalness 0.02 }
+      geometry Box { size 0.12 0.12 1.1 }
+    }
+  ]
+}
+
+Solid {
+  translation 1.7 4.1 0.55
+  name "env_loft_leg_e_n"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.3 0.25 0.2 roughness 0.75 metalness 0.02 }
+      geometry Box { size 0.12 0.12 1.1 }
+    }
+  ]
+}
+
+
+# ---------------------------------------------------------------- movable props
+
+DEF P00 Solid {
+  translation -1.5 2 0
+  rotation 0 0 1 0
+  name "prop_00_heavy_crate"
+  children [
+    Pose { translation 0 0 0.5 children [ Shape { appearance PBRAppearance { baseColor 0.55 0.38 0.22 roughness 0.6 metalness 0.05 } geometry Box { size 0.66 0.66 1.0 } } ] }
+  ]
+}
+
+DEF P01 Solid {
+  translation 1.5 2 0
+  rotation 0 0 1 0
+  name "prop_01_heavy_crate"
+  children [
+    Pose { translation 0 0 0.5 children [ Shape { appearance PBRAppearance { baseColor 0.55 0.38 0.22 roughness 0.6 metalness 0.05 } geometry Box { size 0.66 0.66 1.0 } } ] }
+  ]
+}
+
+DEF P02 Solid {
+  translation 0 -2.4 0
+  rotation 0 0 1 0
+  name "prop_02_heavy_crate"
+  children [
+    Pose { translation 0 0 0.5 children [ Shape { appearance PBRAppearance { baseColor 0.55 0.38 0.22 roughness 0.6 metalness 0.05 } geometry Box { size 0.66 0.66 1.0 } } ] }
+  ]
+}
+
+DEF P03 Solid {
+  translation -2.8 0 0
+  rotation 0 0 1 0
+  name "prop_03_light_crate"
+  children [
+    Pose { translation 0 0 0.25 children [ Shape { appearance PBRAppearance { baseColor 0.8 0.62 0.35 roughness 0.6 metalness 0.05 } geometry Box { size 0.46 0.46 0.5 } } ] }
+  ]
+}
+
+DEF P04 Solid {
+  translation 2.8 0 0
+  rotation 0 0 1 0
+  name "prop_04_light_crate"
+  children [
+    Pose { translation 0 0 0.25 children [ Shape { appearance PBRAppearance { baseColor 0.8 0.62 0.35 roughness 0.6 metalness 0.05 } geometry Box { size 0.46 0.46 0.5 } } ] }
+  ]
+}
+
+DEF P05 Solid {
+  translation -0.65 1.25 0
+  rotation 0 0 1 0
+  name "prop_05_light_crate"
+  children [
+    Pose { translation 0 0 0.25 children [ Shape { appearance PBRAppearance { baseColor 0.8 0.62 0.35 roughness 0.6 metalness 0.05 } geometry Box { size 0.46 0.46 0.5 } } ] }
+  ]
+}
+
+DEF P06 Solid {
+  translation 0.65 1.25 0
+  rotation 0 0 1 0
+  name "prop_06_light_crate"
+  children [
+    Pose { translation 0 0 0.25 children [ Shape { appearance PBRAppearance { baseColor 0.8 0.62 0.35 roughness 0.6 metalness 0.05 } geometry Box { size 0.46 0.46 0.5 } } ] }
+  ]
+}
+
+DEF P07 Solid {
+  translation -3.9 0.8 0
+  rotation 0 0 1 0
+  name "prop_07_ramp"
+  children [
+    Pose { translation 0 0 0.04 children [ Shape { appearance PBRAppearance { baseColor 0.66 0.68 0.74 roughness 0.6 metalness 0.05 } geometry Box { size 0.70 0.90 0.08 } } ] }
+  ]
+}
+
+DEF P08 Solid {
+  translation 3.9 0.8 0
+  rotation 0 0 1 0
+  name "prop_08_ramp"
+  children [
+    Pose { translation 0 0 0.04 children [ Shape { appearance PBRAppearance { baseColor 0.66 0.68 0.74 roughness 0.6 metalness 0.05 } geometry Box { size 0.70 0.90 0.08 } } ] }
+  ]
+}
+
+DEF P09 Solid {
+  translation -3.8 -1.4 0
+  rotation 0 0 1 0
+  name "prop_09_ladder"
+  children [
+    Pose { translation 0 0 0.03 children [ Shape { appearance PBRAppearance { baseColor 0.82 0.74 0.3 roughness 0.6 metalness 0.05 } geometry Box { size 0.50 0.74 0.06 } } ] }
+  ]
+}
+
+DEF P10 Solid {
+  translation 3.8 -1.4 0
+  rotation 0 0 1 0
+  name "prop_10_ladder"
+  children [
+    Pose { translation 0 0 0.03 children [ Shape { appearance PBRAppearance { baseColor 0.82 0.74 0.3 roughness 0.6 metalness 0.05 } geometry Box { size 0.50 0.74 0.06 } } ] }
+  ]
+}
+
+DEF P11 Solid {
+  translation -1 -2.8 0
+  rotation 0 0 1 0
+  name "prop_11_barrel"
+  children [
+    Pose { translation 0 0 0.45 children [ Shape { appearance PBRAppearance { baseColor 0.25 0.45 0.65 roughness 0.6 metalness 0.05 } geometry Cylinder { height 0.9 radius 0.22 } } ] }
+  ]
+}
+
+DEF P12 Solid {
+  translation 1 -2.8 0
+  rotation 0 0 1 0
+  name "prop_12_barrel"
+  children [
+    Pose { translation 0 0 0.45 children [ Shape { appearance PBRAppearance { baseColor 0.25 0.45 0.65 roughness 0.6 metalness 0.05 } geometry Cylinder { height 0.9 radius 0.22 } } ] }
+  ]
+}
+
+DEF P13 Solid {
+  translation 1.7 -3.3 0
+  rotation 0 0 1 0
+  name "prop_13_cone"
+  children [
+    Pose { translation 0 0 0.175 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.35 0.1 roughness 0.6 metalness 0.05 } geometry Cone { height 0.35 bottomRadius 0.16 } } ] }
+  ]
+}
+
+DEF P14 Solid {
+  translation -1.7 -3.3 0
+  rotation 0 0 1 0
+  name "prop_14_cone"
+  children [
+    Pose { translation 0 0 0.175 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.35 0.1 roughness 0.6 metalness 0.05 } geometry Cone { height 0.35 bottomRadius 0.16 } } ] }
+  ]
+}
+
+DEF P15 Solid {
+  translation 3.3 0 0
+  rotation 0 0 1 0
+  name "prop_15_cone"
+  children [
+    Pose { translation 0 0 0.175 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.35 0.1 roughness 0.6 metalness 0.05 } geometry Cone { height 0.35 bottomRadius 0.16 } } ] }
+  ]
+}
+
+
+# ---------------------------------------------------------------- pedestrians
+
+DEF HIDER_1 Pedestrian {
+  translation -3.6 3.6 1.27
+  rotation 0 0 1 -0.785398
+  name "hider_1"
+  controller "<none>"
+  controllerArgs [ "supervisor_driven" ]
+  shirtColor 1 0.45 0.05
+  pantsColor 0.25 0.16 0.1
+  shoesColor 0.15 0.1 0.08
+  skinColor 0.98 0.76 0.62
+  enableBoundingObject FALSE
+}
+
+DEF HIDER_2 Pedestrian {
+  translation 3.6 3.6 1.27
+  rotation 0 0 1 -2.35619
+  name "hider_2"
+  controller "<none>"
+  controllerArgs [ "supervisor_driven" ]
+  shirtColor 0.91 0.4095 0.0455
+  pantsColor 0.25 0.16 0.1
+  shoesColor 0.15 0.1 0.08
+  skinColor 0.98 0.76 0.62
+  enableBoundingObject FALSE
+}
+
+DEF HIDER_3 Pedestrian {
+  translation -3.6 -3.6 1.27
+  rotation 0 0 1 0.785398
+  name "hider_3"
+  controller "<none>"
+  controllerArgs [ "supervisor_driven" ]
+  shirtColor 0.82 0.369 0.041
+  pantsColor 0.25 0.16 0.1
+  shoesColor 0.15 0.1 0.08
+  skinColor 0.98 0.76 0.62
+  enableBoundingObject FALSE
+}
+
+DEF HIDER_4 Pedestrian {
+  translation 3.6 -3.6 1.27
+  rotation 0 0 1 2.35619
+  name "hider_4"
+  controller "<none>"
+  controllerArgs [ "supervisor_driven" ]
+  shirtColor 0.73 0.3285 0.0365
+  pantsColor 0.25 0.16 0.1
+  shoesColor 0.15 0.1 0.08
+  skinColor 0.98 0.76 0.62
+  enableBoundingObject FALSE
+}
+
+DEF HIDER_5 Pedestrian {
+  translation 0 2.55 1.27
+  rotation 0 0 1 -1.5708
+  name "hider_5"
+  controller "<none>"
+  controllerArgs [ "supervisor_driven" ]
+  shirtColor 0.64 0.288 0.032
+  pantsColor 0.25 0.16 0.1
+  shoesColor 0.15 0.1 0.08
+  skinColor 0.98 0.76 0.62
+  enableBoundingObject FALSE
+}
+
+DEF SEEKER_1 Pedestrian {
+  translation -1.7 -3.9 1.27
+  rotation 0 0 1 1.5708
+  name "seeker_1"
+  controller "<none>"
+  controllerArgs [ "supervisor_driven" ]
+  shirtColor 0.08 0.62 0.92
+  pantsColor 0.08 0.12 0.26
+  shoesColor 0.08 0.08 0.1
+  skinColor 0.92 0.74 0.64
+  enableBoundingObject FALSE
+}
+
+DEF SEEKER_2 Pedestrian {
+  translation -0.85 -3.9 1.27
+  rotation 0 0 1 1.5708
+  name "seeker_2"
+  controller "<none>"
+  controllerArgs [ "supervisor_driven" ]
+  shirtColor 0.0728 0.5642 0.8372
+  pantsColor 0.08 0.12 0.26
+  shoesColor 0.08 0.08 0.1
+  skinColor 0.92 0.74 0.64
+  enableBoundingObject FALSE
+}
+
+DEF SEEKER_3 Pedestrian {
+  translation 0 -3.9 1.27
+  rotation 0 0 1 1.5708
+  name "seeker_3"
+  controller "<none>"
+  controllerArgs [ "supervisor_driven" ]
+  shirtColor 0.0656 0.5084 0.7544
+  pantsColor 0.08 0.12 0.26
+  shoesColor 0.08 0.08 0.1
+  skinColor 0.92 0.74 0.64
+  enableBoundingObject FALSE
+}
+
+DEF SEEKER_4 Pedestrian {
+  translation 0.85 -3.9 1.27
+  rotation 0 0 1 1.5708
+  name "seeker_4"
+  controller "<none>"
+  controllerArgs [ "supervisor_driven" ]
+  shirtColor 0.0584 0.4526 0.6716
+  pantsColor 0.08 0.12 0.26
+  shoesColor 0.08 0.08 0.1
+  skinColor 0.92 0.74 0.64
+  enableBoundingObject FALSE
+}
+
+DEF SEEKER_5 Pedestrian {
+  translation 1.7 -3.9 1.27
+  rotation 0 0 1 1.5708
+  name "seeker_5"
+  controller "<none>"
+  controllerArgs [ "supervisor_driven" ]
+  shirtColor 0.0512 0.3968 0.5888
+  pantsColor 0.08 0.12 0.26
+  shoesColor 0.08 0.08 0.1
+  skinColor 0.92 0.74 0.64
+  enableBoundingObject FALSE
+}
+
+
+# ---------------------------------------------------------------- supervisor
+Robot {
+  translation 0 0 12
+  name "arena_supervisor"
+  controller "arena_supervisor"
+  supervisor TRUE
+  window "<none>"
+}

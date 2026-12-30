@@ -1,0 +1,535 @@
+{
+  "schema": "pedestrian_arena_layout_v1",
+  "generated_by": "tools/generate_arena_world.py",
+  "world_file": "worlds/hide_and_seek_arena.wbt",
+  "world_sha256": "454ddd6d5cef76265c0497d2c11a2bda8d4325dc52a2e98b46ec91a59f735abe",
+  "arena": {
+    "floor_size_m": [
+      9.0,
+      9.0
+    ],
+    "bounds_xy_m": [
+      -4.5,
+      -4.5,
+      4.5,
+      4.5
+    ],
+    "wall_height_m": 1.8,
+    "wall_thickness_m": 0.12,
+    "rectangle_arena_floor_size_m": 9.6,
+    "basic_time_step_ms": 25,
+    "control_basic_steps": 10,
+    "control_dt_s": 0.25,
+    "prep_steps": 48,
+    "seek_steps": 272,
+    "total_steps": 320,
+    "episode_s": 80.0
+  },
+  "pedestrians": {
+    "proto": "Pedestrian (stock Webots R2027a PROTO)",
+    "proto_url": "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/humans/pedestrian/protos/Pedestrian.proto",
+    "count": 10,
+    "root_height_m": 1.27,
+    "controller": "<none>",
+    "controller_args": [
+      "supervisor_driven"
+    ],
+    "note": "Non-empty controllerArgs makes the PROTO build 13 HingeJoints and expose its hidden joint-angle fields; controller '<none>' disables the stock gait controller so the supervisor moves the roots and poses the joints directly.",
+    "team_colors": {
+      "hider": {
+        "name": "orange",
+        "shirt": [
+          1.0,
+          0.45,
+          0.05
+        ]
+      },
+      "seeker": {
+        "name": "cyan",
+        "shirt": [
+          0.08,
+          0.62,
+          0.92
+        ]
+      }
+    },
+    "spawns": {
+      "hider": [
+        {
+          "name": "hider_1",
+          "slot": 0,
+          "x": -3.6,
+          "y": 3.6,
+          "yaw_rad": -0.7853981633974483
+        },
+        {
+          "name": "hider_2",
+          "slot": 1,
+          "x": 3.6,
+          "y": 3.6,
+          "yaw_rad": -2.356194490192345
+        },
+        {
+          "name": "hider_3",
+          "slot": 2,
+          "x": -3.6,
+          "y": -3.6,
+          "yaw_rad": 0.7853981633974483
+        },
+        {
+          "name": "hider_4",
+          "slot": 3,
+          "x": 3.6,
+          "y": -3.6,
+          "yaw_rad": 2.356194490192345
+        },
+        {
+          "name": "hider_5",
+          "slot": 4,
+          "x": 0.0,
+          "y": 2.55,
+          "yaw_rad": -1.5707963267948966
+        }
+      ],
+      "seeker": [
+        {
+          "name": "seeker_1",
+          "slot": 0,
+          "x": -1.7,
+          "y": -3.9,
+          "yaw_rad": 1.5707963267948966
+        },
+        {
+          "name": "seeker_2",
+          "slot": 1,
+          "x": -0.85,
+          "y": -3.9,
+          "yaw_rad": 1.5707963267948966
+        },
+        {
+          "name": "seeker_3",
+          "slot": 2,
+          "x": 0.0,
+          "y": -3.9,
+          "yaw_rad": 1.5707963267948966
+        },
+        {
+          "name": "seeker_4",
+          "slot": 3,
+          "x": 0.85,
+          "y": -3.9,
+          "yaw_rad": 1.5707963267948966
+        },
+        {
+          "name": "seeker_5",
+          "slot": 4,
+          "x": 1.7,
+          "y": -3.9,
+          "yaw_rad": 1.5707963267948966
+        }
+      ]
+    }
+  },
+  "loft": {
+    "xmin": -2.0,
+    "xmax": 2.0,
+    "ymin": 3.0,
+    "ymax": 4.25,
+    "height_m": 1.2,
+    "edge_snap_y": 2.55,
+    "climb_inset_m": 0.3,
+    "zone": "hiding_zone_loft"
+  },
+  "fixed_obstacles": [
+    {
+      "name": "west_wall",
+      "center_xy": [
+        -2.2,
+        1.2
+      ],
+      "size_xy": [
+        0.25,
+        1.8
+      ],
+      "height_m": 1.8,
+      "blocks_los": true
+    },
+    {
+      "name": "east_wall",
+      "center_xy": [
+        2.2,
+        1.2
+      ],
+      "size_xy": [
+        0.25,
+        1.8
+      ],
+      "height_m": 1.8,
+      "blocks_los": true
+    },
+    {
+      "name": "center_block",
+      "center_xy": [
+        0.0,
+        0.2
+      ],
+      "size_xy": [
+        0.9,
+        0.9
+      ],
+      "height_m": 1.4,
+      "blocks_los": true
+    },
+    {
+      "name": "sw_cover",
+      "center_xy": [
+        -1.6,
+        -1.6
+      ],
+      "size_xy": [
+        1.4,
+        0.25
+      ],
+      "height_m": 0.75,
+      "blocks_los": false
+    },
+    {
+      "name": "se_cover",
+      "center_xy": [
+        1.6,
+        -1.6
+      ],
+      "size_xy": [
+        1.4,
+        0.25
+      ],
+      "height_m": 0.75,
+      "blocks_los": false
+    },
+    {
+      "name": "nw_wall",
+      "center_xy": [
+        -2.9,
+        2.2
+      ],
+      "size_xy": [
+        0.25,
+        1.0
+      ],
+      "height_m": 1.8,
+      "blocks_los": true
+    },
+    {
+      "name": "ne_wall",
+      "center_xy": [
+        2.9,
+        2.2
+      ],
+      "size_xy": [
+        0.25,
+        1.0
+      ],
+      "height_m": 1.8,
+      "blocks_los": true
+    },
+    {
+      "name": "loft",
+      "center_xy": [
+        0.0,
+        3.625
+      ],
+      "size_xy": [
+        4.0,
+        1.25
+      ],
+      "height_m": 1.2,
+      "blocks_los": false
+    }
+  ],
+  "props": [
+    {
+      "index": 0,
+      "def": "P00",
+      "name": "prop_00_heavy_crate",
+      "type": "heavy_crate",
+      "spawn_xy": [
+        -1.5,
+        2.0
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 1.0,
+      "radius_m": 0.38,
+      "stackable": true
+    },
+    {
+      "index": 1,
+      "def": "P01",
+      "name": "prop_01_heavy_crate",
+      "type": "heavy_crate",
+      "spawn_xy": [
+        1.5,
+        2.0
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 1.0,
+      "radius_m": 0.38,
+      "stackable": true
+    },
+    {
+      "index": 2,
+      "def": "P02",
+      "name": "prop_02_heavy_crate",
+      "type": "heavy_crate",
+      "spawn_xy": [
+        0.0,
+        -2.4
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 1.0,
+      "radius_m": 0.38,
+      "stackable": true
+    },
+    {
+      "index": 3,
+      "def": "P03",
+      "name": "prop_03_light_crate",
+      "type": "light_crate",
+      "spawn_xy": [
+        -2.8,
+        0.0
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.5,
+      "radius_m": 0.26,
+      "stackable": true
+    },
+    {
+      "index": 4,
+      "def": "P04",
+      "name": "prop_04_light_crate",
+      "type": "light_crate",
+      "spawn_xy": [
+        2.8,
+        0.0
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.5,
+      "radius_m": 0.26,
+      "stackable": true
+    },
+    {
+      "index": 5,
+      "def": "P05",
+      "name": "prop_05_light_crate",
+      "type": "light_crate",
+      "spawn_xy": [
+        -0.65,
+        1.25
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.5,
+      "radius_m": 0.26,
+      "stackable": true
+    },
+    {
+      "index": 6,
+      "def": "P06",
+      "name": "prop_06_light_crate",
+      "type": "light_crate",
+      "spawn_xy": [
+        0.65,
+        1.25
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.5,
+      "radius_m": 0.26,
+      "stackable": true
+    },
+    {
+      "index": 7,
+      "def": "P07",
+      "name": "prop_07_ramp",
+      "type": "ramp",
+      "spawn_xy": [
+        -3.9,
+        0.8
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.15,
+      "radius_m": 0.3,
+      "stackable": false
+    },
+    {
+      "index": 8,
+      "def": "P08",
+      "name": "prop_08_ramp",
+      "type": "ramp",
+      "spawn_xy": [
+        3.9,
+        0.8
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.15,
+      "radius_m": 0.3,
+      "stackable": false
+    },
+    {
+      "index": 9,
+      "def": "P09",
+      "name": "prop_09_ladder",
+      "type": "ladder",
+      "spawn_xy": [
+        -3.8,
+        -1.4
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.15,
+      "radius_m": 0.25,
+      "stackable": false
+    },
+    {
+      "index": 10,
+      "def": "P10",
+      "name": "prop_10_ladder",
+      "type": "ladder",
+      "spawn_xy": [
+        3.8,
+        -1.4
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.15,
+      "radius_m": 0.25,
+      "stackable": false
+    },
+    {
+      "index": 11,
+      "def": "P11",
+      "name": "prop_11_barrel",
+      "type": "barrel",
+      "spawn_xy": [
+        -1.0,
+        -2.8
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.9,
+      "radius_m": 0.26,
+      "stackable": false
+    },
+    {
+      "index": 12,
+      "def": "P12",
+      "name": "prop_12_barrel",
+      "type": "barrel",
+      "spawn_xy": [
+        1.0,
+        -2.8
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.9,
+      "radius_m": 0.26,
+      "stackable": false
+    },
+    {
+      "index": 13,
+      "def": "P13",
+      "name": "prop_13_cone",
+      "type": "cone",
+      "spawn_xy": [
+        1.7,
+        -3.3
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.35,
+      "radius_m": 0.15,
+      "stackable": false
+    },
+    {
+      "index": 14,
+      "def": "P14",
+      "name": "prop_14_cone",
+      "type": "cone",
+      "spawn_xy": [
+        -1.7,
+        -3.3
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.35,
+      "radius_m": 0.15,
+      "stackable": false
+    },
+    {
+      "index": 15,
+      "def": "P15",
+      "name": "prop_15_cone",
+      "type": "cone",
+      "spawn_xy": [
+        3.3,
+        0.0
+      ],
+      "spawn_yaw_deg": 0.0,
+      "height_m": 0.35,
+      "radius_m": 0.15,
+      "stackable": false
+    }
+  ],
+  "hiding_zones": [
+    {
+      "name": "hiding_zone_nw",
+      "center_xy": [
+        -3.6,
+        3.6
+      ],
+      "layer": 0,
+      "radius_m": 0.8
+    },
+    {
+      "name": "hiding_zone_ne",
+      "center_xy": [
+        3.6,
+        3.6
+      ],
+      "layer": 0,
+      "radius_m": 0.8
+    },
+    {
+      "name": "hiding_zone_sw",
+      "center_xy": [
+        -3.6,
+        -3.6
+      ],
+      "layer": 0,
+      "radius_m": 0.8
+    },
+    {
+      "name": "hiding_zone_se",
+      "center_xy": [
+        3.6,
+        -3.6
+      ],
+      "layer": 0,
+      "radius_m": 0.8
+    },
+    {
+      "name": "hiding_zone_loft",
+      "center_xy": [
+        0.0,
+        3.62
+      ],
+      "layer": 1,
+      "radius_m": 0.8
+    }
+  ],
+  "rules": {
+    "dt_s": 0.25,
+    "prep_steps": 48,
+    "seek_steps": 272,
+    "mortify_lock_s": 10.0,
+    "mortify_cooldown_s": 3.0,
+    "mortify_charges": 2,
+    "radio_range_m": 5.0,
+    "capture_radius_m": 0.5,
+    "jump_clear_plain_m": 0.65,
+    "jump_clear_ramp_m": 1.45,
+    "stack_max_top_m": 2.0
+  }
+}

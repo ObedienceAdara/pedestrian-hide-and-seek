@@ -1,0 +1,4710 @@
+{
+  "schema": "pedestrian_report_metrics_v1",
+  "training": {
+    "c1_hider": {
+      "iters": 10,
+      "envs": 16,
+      "seed": 0,
+      "modes": {
+        "hider": "learn",
+        "seeker": "scripted"
+      },
+      "comm": true,
+      "team_sizes_pool": [
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "init_hider": "data/policies/bc_hider.npz",
+      "init_seeker": "",
+      "total_env_steps": 51200,
+      "wall_seconds": 422.9,
+      "mean_iter_s": 39.7,
+      "first": {
+        "iter": 1,
+        "completed": 27,
+        "hider_win_rate": 0.037,
+        "mean_captures": 4.0,
+        "hider_ep_return": -2.249,
+        "seeker_ep_return": 2.249,
+        "hider_entropy": 2.8487,
+        "seeker_entropy": 0.0,
+        "iter_s": 28.9
+      },
+      "last": {
+        "iter": 10,
+        "completed": 27,
+        "hider_win_rate": 0.1852,
+        "mean_captures": 3.889,
+        "hider_ep_return": -1.971,
+        "seeker_ep_return": 1.971,
+        "hider_entropy": 3.0729,
+        "seeker_entropy": 0.0,
+        "iter_s": 57.6
+      },
+      "pooled_rollout_hider_win_rate": 0.1254,
+      "pooled_rollout_mean_captures": 3.857,
+      "max_rollout_hider_win_rate": 0.2083,
+      "min_rollout_hider_win_rate": 0.0303,
+      "eval": [
+        {
+          "iter": 5,
+          "wall_s": 188.6,
+          "hider_vs_scripted_win": 1.0,
+          "hider_vs_scripted_ret": 0.7338,
+          "seeker_vs_scripted_win": 0.25,
+          "seeker_vs_scripted_ret": 0.1717,
+          "selfplay_hider_win": 1.0,
+          "selfplay_captures": 0.75,
+          "selfplay_hider_ret": 0.7338
+        },
+        {
+          "iter": 10,
+          "wall_s": 450.4,
+          "hider_vs_scripted_win": 1.0,
+          "hider_vs_scripted_ret": 0.5017,
+          "seeker_vs_scripted_win": 1.0,
+          "seeker_vs_scripted_ret": 2.5557,
+          "selfplay_hider_win": 1.0,
+          "selfplay_captures": 1.25,
+          "selfplay_hider_ret": 0.5017
+        }
+      ],
+      "per_iter": [
+        {
+          "iter": 1,
+          "completed": 27,
+          "hider_win_rate": 0.037,
+          "mean_captures": 4.0,
+          "hider_ep_return": -2.249,
+          "seeker_ep_return": 2.249,
+          "hider_entropy": 2.8487,
+          "seeker_entropy": 0.0,
+          "iter_s": 28.9
+        },
+        {
+          "iter": 2,
+          "completed": 33,
+          "hider_win_rate": 0.0303,
+          "mean_captures": 4.0,
+          "hider_ep_return": -2.286,
+          "seeker_ep_return": 2.286,
+          "hider_entropy": 2.8685,
+          "seeker_entropy": 0.0,
+          "iter_s": 29.7
+        },
+        {
+          "iter": 3,
+          "completed": 32,
+          "hider_win_rate": 0.0938,
+          "mean_captures": 3.875,
+          "hider_ep_return": -2.116,
+          "seeker_ep_return": 2.116,
+          "hider_entropy": 2.8659,
+          "seeker_entropy": 0.0,
+          "iter_s": 33.9
+        },
+        {
+          "iter": 4,
+          "completed": 26,
+          "hider_win_rate": 0.0769,
+          "mean_captures": 3.923,
+          "hider_ep_return": -2.195,
+          "seeker_ep_return": 2.195,
+          "hider_entropy": 2.9124,
+          "seeker_entropy": 0.0,
+          "iter_s": 36.5
+        },
+        {
+          "iter": 5,
+          "completed": 29,
+          "hider_win_rate": 0.1724,
+          "mean_captures": 3.793,
+          "hider_ep_return": -1.957,
+          "seeker_ep_return": 1.957,
+          "hider_entropy": 2.9623,
+          "seeker_entropy": 0.0,
+          "iter_s": 33.4
+        },
+        {
+          "iter": 6,
+          "completed": 28,
+          "hider_win_rate": 0.1429,
+          "mean_captures": 3.857,
+          "hider_ep_return": -2.035,
+          "seeker_ep_return": 2.035,
+          "hider_entropy": 2.9953,
+          "seeker_entropy": 0.0,
+          "iter_s": 29.3
+        },
+        {
+          "iter": 7,
+          "completed": 24,
+          "hider_win_rate": 0.125,
+          "mean_captures": 3.833,
+          "hider_ep_return": -2.046,
+          "seeker_ep_return": 2.046,
+          "hider_entropy": 3.0134,
+          "seeker_entropy": 0.0,
+          "iter_s": 40.3
+        },
+        {
+          "iter": 8,
+          "completed": 24,
+          "hider_win_rate": 0.2083,
+          "mean_captures": 3.708,
+          "hider_ep_return": -1.849,
+          "seeker_ep_return": 1.849,
+          "hider_entropy": 3.0842,
+          "seeker_entropy": 0.0,
+          "iter_s": 55.5
+        },
+        {
+          "iter": 9,
+          "completed": 29,
+          "hider_win_rate": 0.2069,
+          "mean_captures": 3.69,
+          "hider_ep_return": -1.879,
+          "seeker_ep_return": 1.879,
+          "hider_entropy": 3.0399,
+          "seeker_entropy": 0.0,
+          "iter_s": 51.6
+        },
+        {
+          "iter": 10,
+          "completed": 27,
+          "hider_win_rate": 0.1852,
+          "mean_captures": 3.889,
+          "hider_ep_return": -1.971,
+          "seeker_ep_return": 1.971,
+          "hider_entropy": 3.0729,
+          "seeker_entropy": 0.0,
+          "iter_s": 57.6
+        }
+      ]
+    },
+    "c1_seeker": {
+      "iters": 10,
+      "envs": 16,
+      "seed": 0,
+      "modes": {
+        "hider": "scripted",
+        "seeker": "learn"
+      },
+      "comm": true,
+      "team_sizes_pool": [
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "init_hider": "",
+      "init_seeker": "data/policies/bc_seeker.npz",
+      "total_env_steps": 51200,
+      "wall_seconds": 351.5,
+      "mean_iter_s": 33.1,
+      "first": {
+        "iter": 1,
+        "completed": 16,
+        "hider_win_rate": 1.0,
+        "mean_captures": 1.375,
+        "hider_ep_return": 0.426,
+        "seeker_ep_return": -0.426,
+        "hider_entropy": 0.0,
+        "seeker_entropy": 2.9719,
+        "iter_s": 35.5
+      },
+      "last": {
+        "iter": 10,
+        "completed": 16,
+        "hider_win_rate": 1.0,
+        "mean_captures": 0.75,
+        "hider_ep_return": 0.556,
+        "seeker_ep_return": -0.556,
+        "hider_entropy": 0.0,
+        "seeker_entropy": 3.1389,
+        "iter_s": 31.8
+      },
+      "pooled_rollout_hider_win_rate": 1.0,
+      "pooled_rollout_mean_captures": 1.15,
+      "max_rollout_hider_win_rate": 1.0,
+      "min_rollout_hider_win_rate": 1.0,
+      "eval": [
+        {
+          "iter": 5,
+          "wall_s": 191.7,
+          "hider_vs_scripted_win": 0.75,
+          "hider_vs_scripted_ret": -0.1717,
+          "seeker_vs_scripted_win": 0.0,
+          "seeker_vs_scripted_ret": -1.019,
+          "selfplay_hider_win": 1.0,
+          "selfplay_captures": 0.0,
+          "selfplay_hider_ret": 1.019
+        },
+        {
+          "iter": 10,
+          "wall_s": 370.7,
+          "hider_vs_scripted_win": 0.0,
+          "hider_vs_scripted_ret": -2.5557,
+          "seeker_vs_scripted_win": 0.0,
+          "seeker_vs_scripted_ret": -1.0351,
+          "selfplay_hider_win": 1.0,
+          "selfplay_captures": 0.0,
+          "selfplay_hider_ret": 1.0351
+        }
+      ],
+      "per_iter": [
+        {
+          "iter": 1,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.375,
+          "hider_ep_return": 0.426,
+          "seeker_ep_return": -0.426,
+          "hider_entropy": 0.0,
+          "seeker_entropy": 2.9719,
+          "iter_s": 35.5
+        },
+        {
+          "iter": 2,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.625,
+          "hider_ep_return": 0.328,
+          "seeker_ep_return": -0.328,
+          "hider_entropy": 0.0,
+          "seeker_entropy": 3.0916,
+          "iter_s": 33.0
+        },
+        {
+          "iter": 3,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.25,
+          "hider_ep_return": 0.471,
+          "seeker_ep_return": -0.471,
+          "hider_entropy": 0.0,
+          "seeker_entropy": 3.0793,
+          "iter_s": 37.5
+        },
+        {
+          "iter": 4,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.562,
+          "hider_ep_return": 0.354,
+          "seeker_ep_return": -0.354,
+          "hider_entropy": 0.0,
+          "seeker_entropy": 3.0547,
+          "iter_s": 34.6
+        },
+        {
+          "iter": 5,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.312,
+          "hider_ep_return": 0.44,
+          "seeker_ep_return": -0.44,
+          "hider_entropy": 0.0,
+          "seeker_entropy": 3.0863,
+          "iter_s": 30.8
+        },
+        {
+          "iter": 6,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.25,
+          "hider_ep_return": 0.426,
+          "seeker_ep_return": -0.426,
+          "hider_entropy": 0.0,
+          "seeker_entropy": 3.0756,
+          "iter_s": 30.5
+        },
+        {
+          "iter": 7,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 0.875,
+          "hider_ep_return": 0.57,
+          "seeker_ep_return": -0.57,
+          "hider_entropy": 0.0,
+          "seeker_entropy": 3.1041,
+          "iter_s": 31.0
+        },
+        {
+          "iter": 8,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 0.75,
+          "hider_ep_return": 0.613,
+          "seeker_ep_return": -0.613,
+          "hider_entropy": 0.0,
+          "seeker_entropy": 3.119,
+          "iter_s": 31.9
+        },
+        {
+          "iter": 9,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 0.75,
+          "hider_ep_return": 0.622,
+          "seeker_ep_return": -0.622,
+          "hider_entropy": 0.0,
+          "seeker_entropy": 3.1068,
+          "iter_s": 34.6
+        },
+        {
+          "iter": 10,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 0.75,
+          "hider_ep_return": 0.556,
+          "seeker_ep_return": -0.556,
+          "hider_entropy": 0.0,
+          "seeker_entropy": 3.1389,
+          "iter_s": 31.8
+        }
+      ]
+    },
+    "sp_comm": {
+      "iters": 20,
+      "envs": 16,
+      "seed": 1,
+      "modes": {
+        "hider": "learn",
+        "seeker": "learn"
+      },
+      "comm": true,
+      "team_sizes_pool": [
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "init_hider": "data/train/c1_hider/exports/final_hider.npz",
+      "init_seeker": "data/train/c1_seeker/exports/final_seeker.npz",
+      "total_env_steps": 102400,
+      "wall_seconds": 1266.8,
+      "mean_iter_s": 55.6,
+      "first": {
+        "iter": 1,
+        "completed": 16,
+        "hider_win_rate": 1.0,
+        "mean_captures": 0.625,
+        "hider_ep_return": 0.587,
+        "seeker_ep_return": -0.587,
+        "hider_entropy": 3.103,
+        "seeker_entropy": 3.4372,
+        "iter_s": 95.7
+      },
+      "last": {
+        "iter": 20,
+        "completed": 21,
+        "hider_win_rate": 0.2381,
+        "mean_captures": 3.714,
+        "hider_ep_return": -1.773,
+        "seeker_ep_return": 1.773,
+        "hider_entropy": 4.3895,
+        "seeker_entropy": 3.894,
+        "iter_s": 52.2
+      },
+      "pooled_rollout_hider_win_rate": 0.7708,
+      "pooled_rollout_mean_captures": 2.159,
+      "max_rollout_hider_win_rate": 1.0,
+      "min_rollout_hider_win_rate": 0.1579,
+      "eval": [
+        {
+          "iter": 5,
+          "wall_s": 369.3,
+          "hider_vs_scripted_win": 1.0,
+          "hider_vs_scripted_ret": 0.7611,
+          "seeker_vs_scripted_win": 0.0,
+          "seeker_vs_scripted_ret": -1.0284,
+          "selfplay_hider_win": 1.0,
+          "selfplay_captures": 0.0,
+          "selfplay_hider_ret": 1.0
+        },
+        {
+          "iter": 10,
+          "wall_s": 688.7,
+          "hider_vs_scripted_win": 1.0,
+          "hider_vs_scripted_ret": 0.9145,
+          "seeker_vs_scripted_win": 0.0,
+          "seeker_vs_scripted_ret": -1.0479,
+          "selfplay_hider_win": 1.0,
+          "selfplay_captures": 0.0,
+          "selfplay_hider_ret": 1.0
+        },
+        {
+          "iter": 15,
+          "wall_s": 1001.4,
+          "hider_vs_scripted_win": 1.0,
+          "hider_vs_scripted_ret": 0.5699,
+          "seeker_vs_scripted_win": 0.0,
+          "seeker_vs_scripted_ret": -0.9952,
+          "selfplay_hider_win": 1.0,
+          "selfplay_captures": 0.0,
+          "selfplay_hider_ret": 1.0037
+        },
+        {
+          "iter": 20,
+          "wall_s": 1317.0,
+          "hider_vs_scripted_win": 1.0,
+          "hider_vs_scripted_ret": 0.5957,
+          "seeker_vs_scripted_win": 0.0,
+          "seeker_vs_scripted_ret": -0.7283,
+          "selfplay_hider_win": 1.0,
+          "selfplay_captures": 0.1667,
+          "selfplay_hider_ret": 0.8929
+        }
+      ],
+      "per_iter": [
+        {
+          "iter": 1,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 0.625,
+          "hider_ep_return": 0.587,
+          "seeker_ep_return": -0.587,
+          "hider_entropy": 3.103,
+          "seeker_entropy": 3.4372,
+          "iter_s": 95.7
+        },
+        {
+          "iter": 2,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.0,
+          "hider_ep_return": 0.492,
+          "seeker_ep_return": -0.492,
+          "hider_entropy": 3.0448,
+          "seeker_entropy": 3.4651,
+          "iter_s": 53.4
+        },
+        {
+          "iter": 3,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.562,
+          "hider_ep_return": 0.319,
+          "seeker_ep_return": -0.319,
+          "hider_entropy": 3.2273,
+          "seeker_entropy": 3.4132,
+          "iter_s": 52.3
+        },
+        {
+          "iter": 4,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.812,
+          "hider_ep_return": 0.292,
+          "seeker_ep_return": -0.292,
+          "hider_entropy": 3.2813,
+          "seeker_entropy": 3.4597,
+          "iter_s": 59.9
+        },
+        {
+          "iter": 5,
+          "completed": 16,
+          "hider_win_rate": 0.9375,
+          "mean_captures": 2.312,
+          "hider_ep_return": -0.04,
+          "seeker_ep_return": 0.04,
+          "hider_entropy": 3.3995,
+          "seeker_entropy": 3.5388,
+          "iter_s": 55.6
+        },
+        {
+          "iter": 6,
+          "completed": 16,
+          "hider_win_rate": 0.9375,
+          "mean_captures": 2.438,
+          "hider_ep_return": -0.045,
+          "seeker_ep_return": 0.045,
+          "hider_entropy": 3.4561,
+          "seeker_entropy": 3.4138,
+          "iter_s": 54.9
+        },
+        {
+          "iter": 7,
+          "completed": 16,
+          "hider_win_rate": 0.9375,
+          "mean_captures": 2.125,
+          "hider_ep_return": 0.027,
+          "seeker_ep_return": -0.027,
+          "hider_entropy": 3.4715,
+          "seeker_entropy": 3.418,
+          "iter_s": 54.5
+        },
+        {
+          "iter": 8,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.5,
+          "hider_ep_return": 0.405,
+          "seeker_ep_return": -0.405,
+          "hider_entropy": 3.4077,
+          "seeker_entropy": 3.5228,
+          "iter_s": 51.4
+        },
+        {
+          "iter": 9,
+          "completed": 16,
+          "hider_win_rate": 0.9375,
+          "mean_captures": 1.438,
+          "hider_ep_return": 0.284,
+          "seeker_ep_return": -0.284,
+          "hider_entropy": 3.6121,
+          "seeker_entropy": 3.6346,
+          "iter_s": 52.6
+        },
+        {
+          "iter": 10,
+          "completed": 16,
+          "hider_win_rate": 1.0,
+          "mean_captures": 1.375,
+          "hider_ep_return": 0.432,
+          "seeker_ep_return": -0.432,
+          "hider_entropy": 3.8771,
+          "seeker_entropy": 3.5166,
+          "iter_s": 53.4
+        },
+        {
+          "iter": 11,
+          "completed": 16,
+          "hider_win_rate": 0.8125,
+          "mean_captures": 1.875,
+          "hider_ep_return": -0.101,
+          "seeker_ep_return": 0.101,
+          "hider_entropy": 3.9742,
+          "seeker_entropy": 3.7285,
+          "iter_s": 52.3
+        },
+        {
+          "iter": 12,
+          "completed": 16,
+          "hider_win_rate": 0.8125,
+          "mean_captures": 2.375,
+          "hider_ep_return": -0.258,
+          "seeker_ep_return": 0.258,
+          "hider_entropy": 3.8878,
+          "seeker_entropy": 3.6622,
+          "iter_s": 54.0
+        },
+        {
+          "iter": 13,
+          "completed": 16,
+          "hider_win_rate": 0.8125,
+          "mean_captures": 2.25,
+          "hider_ep_return": -0.247,
+          "seeker_ep_return": 0.247,
+          "hider_entropy": 3.9342,
+          "seeker_entropy": 3.7694,
+          "iter_s": 51.4
+        },
+        {
+          "iter": 14,
+          "completed": 16,
+          "hider_win_rate": 0.75,
+          "mean_captures": 2.25,
+          "hider_ep_return": -0.328,
+          "seeker_ep_return": 0.328,
+          "hider_entropy": 4.0078,
+          "seeker_entropy": 3.8183,
+          "iter_s": 52.3
+        },
+        {
+          "iter": 15,
+          "completed": 16,
+          "hider_win_rate": 0.875,
+          "mean_captures": 1.625,
+          "hider_ep_return": 0.097,
+          "seeker_ep_return": -0.097,
+          "hider_entropy": 3.9364,
+          "seeker_entropy": 3.8162,
+          "iter_s": 52.1
+        },
+        {
+          "iter": 16,
+          "completed": 16,
+          "hider_win_rate": 0.6875,
+          "mean_captures": 2.625,
+          "hider_ep_return": -0.571,
+          "seeker_ep_return": 0.571,
+          "hider_entropy": 3.9532,
+          "seeker_entropy": 3.81,
+          "iter_s": 51.9
+        },
+        {
+          "iter": 17,
+          "completed": 18,
+          "hider_win_rate": 0.5556,
+          "mean_captures": 3.111,
+          "hider_ep_return": -0.985,
+          "seeker_ep_return": 0.985,
+          "hider_entropy": 4.1221,
+          "seeker_entropy": 3.8333,
+          "iter_s": 52.6
+        },
+        {
+          "iter": 18,
+          "completed": 19,
+          "hider_win_rate": 0.1579,
+          "mean_captures": 3.632,
+          "hider_ep_return": -1.912,
+          "seeker_ep_return": 1.912,
+          "hider_entropy": 4.1764,
+          "seeker_entropy": 3.8216,
+          "iter_s": 52.1
+        },
+        {
+          "iter": 19,
+          "completed": 22,
+          "hider_win_rate": 0.4091,
+          "mean_captures": 3.545,
+          "hider_ep_return": -1.376,
+          "seeker_ep_return": 1.376,
+          "hider_entropy": 4.3178,
+          "seeker_entropy": 3.9451,
+          "iter_s": 56.5
+        },
+        {
+          "iter": 20,
+          "completed": 21,
+          "hider_win_rate": 0.2381,
+          "mean_captures": 3.714,
+          "hider_ep_return": -1.773,
+          "seeker_ep_return": 1.773,
+          "hider_entropy": 4.3895,
+          "seeker_entropy": 3.894,
+          "iter_s": 52.2
+        }
+      ]
+    }
+  },
+  "bc": {
+    "hider": {
+      "team": "hider",
+      "episodes": 64,
+      "control_steps": 15363,
+      "active_samples": 46258,
+      "epochs": 12,
+      "seed": 0,
+      "comm": true,
+      "hidden": 192,
+      "gru_hidden": 128,
+      "collect_seconds": 73.75,
+      "export": "data\\policies\\bc_hider.npz",
+      "winners": {
+        "hider": 34,
+        "seeker": 30
+      }
+    },
+    "seeker": {
+      "team": "seeker",
+      "episodes": 64,
+      "control_steps": 15363,
+      "active_samples": 48919,
+      "epochs": 12,
+      "seed": 0,
+      "comm": true,
+      "hidden": 192,
+      "gru_hidden": 128,
+      "collect_seconds": 99.46,
+      "export": "data\\policies\\bc_seeker.npz",
+      "winners": {
+        "hider": 34,
+        "seeker": 30
+      }
+    }
+  },
+  "eval_matrix": {
+    "final_matrix": {
+      "hider_names": [
+        "scripted",
+        "random",
+        "bc",
+        "ppo_stage1",
+        "ppo_sp"
+      ],
+      "seeker_names": [
+        "scripted",
+        "random",
+        "bc",
+        "ppo_stage1",
+        "ppo_sp"
+      ],
+      "hider_win_rate": [
+        [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.875,
+          1.0,
+          1.0,
+          0.9375
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "hider_win_ci95": [
+        [
+          0.253,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.1674,
+          0.0,
+          0.0,
+          0.1225
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "mean_captures": [
+        [
+          4.125,
+          1.25,
+          0.0,
+          0.0,
+          0.125
+        ],
+        [
+          5.0,
+          3.6875,
+          1.75,
+          1.6875,
+          2.0625
+        ],
+        [
+          1.3125,
+          2.0,
+          0.0,
+          0.0,
+          0.4375
+        ],
+        [
+          0.625,
+          1.25,
+          0.0,
+          0.0,
+          0.375
+        ],
+        [
+          0.6875,
+          1.3125,
+          0.0,
+          0.0,
+          0.4375
+        ]
+      ],
+      "config": {
+        "episodes": 16,
+        "seed": 0,
+        "team_sizes": [
+          5,
+          5
+        ],
+        "comm": true,
+        "deterministic": true,
+        "batch": 8,
+        "randomize": true,
+        "workers": 3
+      },
+      "policies": {
+        "hider": {
+          "scripted": "scripted",
+          "random": "random",
+          "bc": "data/policies/bc_hider.npz",
+          "ppo_stage1": "data/train/c1_hider/exports/final_hider.npz",
+          "ppo_sp": "data/train/sp_comm/exports/final_hider.npz"
+        },
+        "seeker": {
+          "scripted": "scripted",
+          "random": "random",
+          "bc": "data/policies/bc_seeker.npz",
+          "ppo_stage1": "data/train/c1_seeker/exports/final_seeker.npz",
+          "ppo_sp": "data/train/sp_comm/exports/final_seeker.npz"
+        }
+      },
+      "cells": {
+        "scripted vs scripted": {
+          "episodes": 16,
+          "hider_win_rate": 0.5,
+          "hider_win_ci95": 0.253,
+          "mean_captures": 4.125,
+          "mean_captures_ci95": 0.642,
+          "mean_mortify_casts": 3.75,
+          "mean_stacks": 7.688,
+          "mean_deployments": 1.125,
+          "mean_ladder_climbs": 2.75,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1230.31,
+          "mean_messages_delivered": 3091.31,
+          "mean_conceal_steps": 270.8,
+          "wall_seconds": 31.36
+        },
+        "scripted vs random": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.25,
+          "mean_captures_ci95": 0.4562,
+          "mean_mortify_casts": 7.875,
+          "mean_stacks": 22.188,
+          "mean_deployments": 3.25,
+          "mean_ladder_climbs": 2.312,
+          "mean_jumps": 258.625,
+          "mean_ramp_jumps": 0.375,
+          "mean_messages_sent": 1387.44,
+          "mean_messages_delivered": 2842.69,
+          "mean_conceal_steps": 531.6,
+          "wall_seconds": 71.26
+        },
+        "scripted vs bc": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 3.812,
+          "mean_stacks": 12.938,
+          "mean_deployments": 1.25,
+          "mean_ladder_climbs": 0.938,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2726.0,
+          "mean_messages_delivered": 8287.06,
+          "mean_conceal_steps": 419.3,
+          "wall_seconds": 55.59
+        },
+        "scripted vs ppo_stage1": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 4.0,
+          "mean_stacks": 4.688,
+          "mean_deployments": 1.375,
+          "mean_ladder_climbs": 0.938,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2732.06,
+          "mean_messages_delivered": 8279.5,
+          "mean_conceal_steps": 528.6,
+          "wall_seconds": 49.51
+        },
+        "scripted vs ppo_sp": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.125,
+          "mean_captures_ci95": 0.245,
+          "mean_mortify_casts": 4.875,
+          "mean_stacks": 5.375,
+          "mean_deployments": 1.188,
+          "mean_ladder_climbs": 0.938,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2444.94,
+          "mean_messages_delivered": 6911.56,
+          "mean_conceal_steps": 630.0,
+          "wall_seconds": 48.15
+        },
+        "random vs scripted": {
+          "episodes": 16,
+          "hider_win_rate": 0.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 5.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 4.688,
+          "mean_stacks": 4.938,
+          "mean_deployments": 0.188,
+          "mean_ladder_climbs": 0.312,
+          "mean_jumps": 93.625,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 368.75,
+          "mean_messages_delivered": 1006.0,
+          "mean_conceal_steps": 162.1,
+          "wall_seconds": 23.06
+        },
+        "random vs random": {
+          "episodes": 16,
+          "hider_win_rate": 0.875,
+          "hider_win_ci95": 0.1674,
+          "mean_captures": 3.6875,
+          "mean_captures_ci95": 0.3887,
+          "mean_mortify_casts": 8.562,
+          "mean_stacks": 27.188,
+          "mean_deployments": 0.438,
+          "mean_ladder_climbs": 0.125,
+          "mean_jumps": 451.75,
+          "mean_ramp_jumps": 0.062,
+          "mean_messages_sent": 317.62,
+          "mean_messages_delivered": 581.88,
+          "mean_conceal_steps": 379.8,
+          "wall_seconds": 68.11
+        },
+        "random vs bc": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.75,
+          "mean_captures_ci95": 0.49,
+          "mean_mortify_casts": 9.438,
+          "mean_stacks": 15.875,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 272.375,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1634.81,
+          "mean_messages_delivered": 5892.19,
+          "mean_conceal_steps": 258.4,
+          "wall_seconds": 64.85
+        },
+        "random vs ppo_stage1": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.6875,
+          "mean_captures_ci95": 0.5578,
+          "mean_mortify_casts": 9.125,
+          "mean_stacks": 15.812,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 260.938,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1628.69,
+          "mean_messages_delivered": 5880.31,
+          "mean_conceal_steps": 235.8,
+          "wall_seconds": 64.98
+        },
+        "random vs ppo_sp": {
+          "episodes": 16,
+          "hider_win_rate": 0.9375,
+          "hider_win_ci95": 0.1225,
+          "mean_captures": 2.0625,
+          "mean_captures_ci95": 0.6059,
+          "mean_mortify_casts": 8.688,
+          "mean_stacks": 16.125,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 244.438,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 984.19,
+          "mean_messages_delivered": 2841.88,
+          "mean_conceal_steps": 478.4,
+          "wall_seconds": 71.89
+        },
+        "bc vs scripted": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.3125,
+          "mean_captures_ci95": 0.5858,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2587.88,
+          "mean_messages_delivered": 6515.75,
+          "mean_conceal_steps": 39.3,
+          "wall_seconds": 44.03
+        },
+        "bc vs random": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 2.0,
+          "mean_captures_ci95": 0.6451,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 14.25,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 250.25,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1425.44,
+          "mean_messages_delivered": 3468.19,
+          "mean_conceal_steps": 199.0,
+          "wall_seconds": 85.96
+        },
+        "bc vs bc": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2960.0,
+          "mean_messages_delivered": 9359.88,
+          "mean_conceal_steps": 9.2,
+          "wall_seconds": 73.45
+        },
+        "bc vs ppo_stage1": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2959.94,
+          "mean_messages_delivered": 9242.62,
+          "mean_conceal_steps": 8.8,
+          "wall_seconds": 71.36
+        },
+        "bc vs ppo_sp": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.4375,
+          "mean_captures_ci95": 0.2511,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2710.0,
+          "mean_messages_delivered": 8060.38,
+          "mean_conceal_steps": 105.6,
+          "wall_seconds": 79.06
+        },
+        "ppo_stage1 vs scripted": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.625,
+          "mean_captures_ci95": 0.5021,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2659.62,
+          "mean_messages_delivered": 7105.38,
+          "mean_conceal_steps": 645.6,
+          "wall_seconds": 56.19
+        },
+        "ppo_stage1 vs random": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.25,
+          "mean_captures_ci95": 0.4562,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 16.75,
+          "mean_deployments": 0.125,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 250.0,
+          "mean_ramp_jumps": 0.125,
+          "mean_messages_sent": 1104.94,
+          "mean_messages_delivered": 2136.81,
+          "mean_conceal_steps": 776.9,
+          "wall_seconds": 100.78
+        },
+        "ppo_stage1 vs bc": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2847.69,
+          "mean_messages_delivered": 7738.56,
+          "mean_conceal_steps": 641.0,
+          "wall_seconds": 76.87
+        },
+        "ppo_stage1 vs ppo_stage1": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2823.12,
+          "mean_messages_delivered": 7499.25,
+          "mean_conceal_steps": 641.2,
+          "wall_seconds": 76.29
+        },
+        "ppo_stage1 vs ppo_sp": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.375,
+          "mean_captures_ci95": 0.245,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2599.75,
+          "mean_messages_delivered": 5465.0,
+          "mean_conceal_steps": 748.6,
+          "wall_seconds": 58.83
+        },
+        "ppo_sp vs scripted": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.6875,
+          "mean_captures_ci95": 0.5858,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2124.94,
+          "mean_messages_delivered": 6651.44,
+          "mean_conceal_steps": 349.6,
+          "wall_seconds": 40.09
+        },
+        "ppo_sp vs random": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.3125,
+          "mean_captures_ci95": 0.4971,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 12.312,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 250.25,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 876.81,
+          "mean_messages_delivered": 2279.94,
+          "mean_conceal_steps": 563.9,
+          "wall_seconds": 65.18
+        },
+        "ppo_sp vs bc": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2392.0,
+          "mean_messages_delivered": 7034.25,
+          "mean_conceal_steps": 384.8,
+          "wall_seconds": 52.34
+        },
+        "ppo_sp vs ppo_stage1": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2391.88,
+          "mean_messages_delivered": 7443.0,
+          "mean_conceal_steps": 346.1,
+          "wall_seconds": 53.18
+        },
+        "ppo_sp vs ppo_sp": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.4375,
+          "mean_captures_ci95": 0.3083,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 2054.56,
+          "mean_messages_delivered": 4842.25,
+          "mean_conceal_steps": 483.5,
+          "wall_seconds": 52.86
+        }
+      },
+      "wall_seconds": 529.68
+    },
+    "final_matrix_nocomm": {
+      "hider_names": [
+        "scripted",
+        "random",
+        "bc",
+        "ppo_stage1",
+        "ppo_sp"
+      ],
+      "seeker_names": [
+        "scripted",
+        "random",
+        "bc",
+        "ppo_stage1",
+        "ppo_sp"
+      ],
+      "hider_win_rate": [
+        [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.875,
+          1.0,
+          1.0,
+          0.875
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "hider_win_ci95": [
+        [
+          0.253,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.1674,
+          0.0,
+          0.0,
+          0.1674
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "mean_captures": [
+        [
+          4.125,
+          1.25,
+          0.0,
+          0.0,
+          0.25
+        ],
+        [
+          5.0,
+          3.6875,
+          1.6875,
+          2.0625,
+          2.375
+        ],
+        [
+          1.0,
+          2.125,
+          0.0,
+          0.0,
+          0.3125
+        ],
+        [
+          0.5625,
+          1.75,
+          0.0,
+          0.0,
+          0.5
+        ],
+        [
+          0.625,
+          1.1875,
+          0.0,
+          0.0,
+          0.4375
+        ]
+      ],
+      "config": {
+        "episodes": 16,
+        "seed": 0,
+        "team_sizes": [
+          5,
+          5
+        ],
+        "comm": false,
+        "deterministic": true,
+        "batch": 8,
+        "randomize": true,
+        "workers": 3
+      },
+      "policies": {
+        "hider": {
+          "scripted": "scripted",
+          "random": "random",
+          "bc": "data/policies/bc_hider.npz",
+          "ppo_stage1": "data/train/c1_hider/exports/final_hider.npz",
+          "ppo_sp": "data/train/sp_comm/exports/final_hider.npz"
+        },
+        "seeker": {
+          "scripted": "scripted",
+          "random": "random",
+          "bc": "data/policies/bc_seeker.npz",
+          "ppo_stage1": "data/train/c1_seeker/exports/final_seeker.npz",
+          "ppo_sp": "data/train/sp_comm/exports/final_seeker.npz"
+        }
+      },
+      "cells": {
+        "scripted vs scripted": {
+          "episodes": 16,
+          "hider_win_rate": 0.5,
+          "hider_win_ci95": 0.253,
+          "mean_captures": 4.125,
+          "mean_captures_ci95": 0.642,
+          "mean_mortify_casts": 3.75,
+          "mean_stacks": 7.688,
+          "mean_deployments": 1.125,
+          "mean_ladder_climbs": 2.75,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1230.31,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 270.8,
+          "wall_seconds": 29.09
+        },
+        "scripted vs random": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.25,
+          "mean_captures_ci95": 0.4562,
+          "mean_mortify_casts": 7.875,
+          "mean_stacks": 22.188,
+          "mean_deployments": 3.25,
+          "mean_ladder_climbs": 2.312,
+          "mean_jumps": 258.625,
+          "mean_ramp_jumps": 0.375,
+          "mean_messages_sent": 1387.44,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 531.6,
+          "wall_seconds": 79.95
+        },
+        "scripted vs bc": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 3.812,
+          "mean_stacks": 12.938,
+          "mean_deployments": 1.25,
+          "mean_ladder_climbs": 0.938,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1366.0,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 419.3,
+          "wall_seconds": 64.69
+        },
+        "scripted vs ppo_stage1": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 3.938,
+          "mean_stacks": 4.688,
+          "mean_deployments": 1.375,
+          "mean_ladder_climbs": 0.938,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1372.06,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 503.9,
+          "wall_seconds": 78.94
+        },
+        "scripted vs ppo_sp": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.25,
+          "mean_captures_ci95": 0.2191,
+          "mean_mortify_casts": 4.812,
+          "mean_stacks": 4.75,
+          "mean_deployments": 1.125,
+          "mean_ladder_climbs": 0.875,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1317.38,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 567.3,
+          "wall_seconds": 80.04
+        },
+        "random vs scripted": {
+          "episodes": 16,
+          "hider_win_rate": 0.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 5.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 4.688,
+          "mean_stacks": 4.938,
+          "mean_deployments": 0.188,
+          "mean_ladder_climbs": 0.312,
+          "mean_jumps": 93.625,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 368.75,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 162.1,
+          "wall_seconds": 27.96
+        },
+        "random vs random": {
+          "episodes": 16,
+          "hider_win_rate": 0.875,
+          "hider_win_ci95": 0.1674,
+          "mean_captures": 3.6875,
+          "mean_captures_ci95": 0.3887,
+          "mean_mortify_casts": 8.562,
+          "mean_stacks": 27.188,
+          "mean_deployments": 0.438,
+          "mean_ladder_climbs": 0.125,
+          "mean_jumps": 451.75,
+          "mean_ramp_jumps": 0.062,
+          "mean_messages_sent": 317.62,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 379.8,
+          "wall_seconds": 82.13
+        },
+        "random vs bc": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.6875,
+          "mean_captures_ci95": 0.5858,
+          "mean_mortify_casts": 9.312,
+          "mean_stacks": 18.875,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 267.188,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 273.12,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 231.0,
+          "wall_seconds": 115.95
+        },
+        "random vs ppo_stage1": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 2.0625,
+          "mean_captures_ci95": 0.4551,
+          "mean_mortify_casts": 9.062,
+          "mean_stacks": 16.0,
+          "mean_deployments": 0.312,
+          "mean_ladder_climbs": 0.125,
+          "mean_jumps": 242.938,
+          "mean_ramp_jumps": 0.125,
+          "mean_messages_sent": 253.06,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 205.1,
+          "wall_seconds": 166.79
+        },
+        "random vs ppo_sp": {
+          "episodes": 16,
+          "hider_win_rate": 0.875,
+          "hider_win_ci95": 0.1674,
+          "mean_captures": 2.375,
+          "mean_captures_ci95": 0.59,
+          "mean_mortify_casts": 8.0,
+          "mean_stacks": 13.5,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 223.25,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 220.19,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 388.6,
+          "wall_seconds": 168.57
+        },
+        "bc vs scripted": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.0,
+          "mean_captures_ci95": 0.5061,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1356.56,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 21.6,
+          "wall_seconds": 139.92
+        },
+        "bc vs random": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 2.125,
+          "mean_captures_ci95": 0.5623,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 12.938,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 249.812,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 131.44,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 182.5,
+          "wall_seconds": 225.37
+        },
+        "bc vs bc": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 0.0,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 9.2,
+          "wall_seconds": 268.54
+        },
+        "bc vs ppo_stage1": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 0.0,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 8.9,
+          "wall_seconds": 270.61
+        },
+        "bc vs ppo_sp": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.3125,
+          "mean_captures_ci95": 0.2346,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 0.0,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 56.8,
+          "wall_seconds": 229.31
+        },
+        "ppo_stage1 vs scripted": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.5625,
+          "mean_captures_ci95": 0.5051,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1338.62,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 693.9,
+          "wall_seconds": 136.29
+        },
+        "ppo_stage1 vs random": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.75,
+          "mean_captures_ci95": 0.49,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 16.438,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 245.938,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 135.12,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 812.2,
+          "wall_seconds": 163.07
+        },
+        "ppo_stage1 vs bc": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 0.0,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 640.9,
+          "wall_seconds": 73.34
+        },
+        "ppo_stage1 vs ppo_stage1": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 0.0,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 640.7,
+          "wall_seconds": 70.99
+        },
+        "ppo_stage1 vs ppo_sp": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.5,
+          "mean_captures_ci95": 0.3099,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 0.0,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 777.2,
+          "wall_seconds": 70.68
+        },
+        "ppo_sp vs scripted": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.625,
+          "mean_captures_ci95": 0.5623,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 1307.06,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 349.1,
+          "wall_seconds": 64.8
+        },
+        "ppo_sp vs random": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 1.1875,
+          "mean_captures_ci95": 0.4462,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 12.25,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 248.75,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 133.94,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 581.6,
+          "wall_seconds": 120.26
+        },
+        "ppo_sp vs bc": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 0.0,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 385.2,
+          "wall_seconds": 107.19
+        },
+        "ppo_sp vs ppo_stage1": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.0,
+          "mean_captures_ci95": 0.0,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 0.0,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 346.7,
+          "wall_seconds": 90.57
+        },
+        "ppo_sp vs ppo_sp": {
+          "episodes": 16,
+          "hider_win_rate": 1.0,
+          "hider_win_ci95": 0.0,
+          "mean_captures": 0.4375,
+          "mean_captures_ci95": 0.3083,
+          "mean_mortify_casts": 0.0,
+          "mean_stacks": 0.0,
+          "mean_deployments": 0.0,
+          "mean_ladder_climbs": 0.0,
+          "mean_jumps": 0.0,
+          "mean_ramp_jumps": 0.0,
+          "mean_messages_sent": 0.0,
+          "mean_messages_delivered": 0.0,
+          "mean_conceal_steps": 431.9,
+          "wall_seconds": 62.9
+        }
+      },
+      "wall_seconds": 1022.0
+    }
+  },
+  "comm_ablation": {
+    "pairings": [
+      "scripted vs scripted",
+      "scripted vs random",
+      "scripted vs bc",
+      "scripted vs ppo_stage1",
+      "scripted vs ppo_sp",
+      "random vs scripted",
+      "random vs random",
+      "random vs bc",
+      "random vs ppo_stage1",
+      "random vs ppo_sp",
+      "bc vs scripted",
+      "bc vs random",
+      "bc vs bc",
+      "bc vs ppo_stage1",
+      "bc vs ppo_sp",
+      "ppo_stage1 vs scripted",
+      "ppo_stage1 vs random",
+      "ppo_stage1 vs bc",
+      "ppo_stage1 vs ppo_stage1",
+      "ppo_stage1 vs ppo_sp",
+      "ppo_sp vs scripted",
+      "ppo_sp vs random",
+      "ppo_sp vs bc",
+      "ppo_sp vs ppo_stage1",
+      "ppo_sp vs ppo_sp"
+    ],
+    "hider_win_rate_comm_on": [
+      0.5,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.875,
+      1.0,
+      1.0,
+      0.9375,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "hider_win_rate_comm_off": [
+      0.5,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.875,
+      1.0,
+      1.0,
+      0.875,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_captures_comm_on": [
+      4.125,
+      1.25,
+      0.0,
+      0.0,
+      0.125,
+      5.0,
+      3.6875,
+      1.75,
+      1.6875,
+      2.0625,
+      1.3125,
+      2.0,
+      0.0,
+      0.0,
+      0.4375,
+      0.625,
+      1.25,
+      0.0,
+      0.0,
+      0.375,
+      0.6875,
+      1.3125,
+      0.0,
+      0.0,
+      0.4375
+    ],
+    "mean_captures_comm_off": [
+      4.125,
+      1.25,
+      0.0,
+      0.0,
+      0.25,
+      5.0,
+      3.6875,
+      1.6875,
+      2.0625,
+      2.375,
+      1.0,
+      2.125,
+      0.0,
+      0.0,
+      0.3125,
+      0.5625,
+      1.75,
+      0.0,
+      0.0,
+      0.5,
+      0.625,
+      1.1875,
+      0.0,
+      0.0,
+      0.4375
+    ]
+  },
+  "tournament": {
+    "config": {
+      "episodes": 8,
+      "seed": 0,
+      "team_sizes": [
+        5,
+        5
+      ],
+      "comm": true,
+      "elo_k": 24.0,
+      "elo_initial": 1500.0,
+      "elo_method": "iterative per-episode elo with per-sweep K decay",
+      "elo_sweeps": 40,
+      "elo_k_decay": 0.9
+    },
+    "ratings": [
+      {
+        "entity": "hider:bc",
+        "elo": 2164.7,
+        "games": 48,
+        "wins": 48,
+        "losses": 0,
+        "win_rate": 1.0
+      },
+      {
+        "entity": "hider:ppo_stage1",
+        "elo": 2148.9,
+        "games": 48,
+        "wins": 48,
+        "losses": 0,
+        "win_rate": 1.0
+      },
+      {
+        "entity": "hider:ppo_sp",
+        "elo": 2134.4,
+        "games": 48,
+        "wins": 48,
+        "losses": 0,
+        "win_rate": 1.0
+      },
+      {
+        "entity": "hider:scripted",
+        "elo": 1683.4,
+        "games": 48,
+        "wins": 42,
+        "losses": 6,
+        "win_rate": 0.875
+      },
+      {
+        "entity": "hider:mixed_random",
+        "elo": 1585.3,
+        "games": 48,
+        "wins": 40,
+        "losses": 8,
+        "win_rate": 0.8333
+      },
+      {
+        "entity": "hider:random",
+        "elo": 1477.6,
+        "games": 48,
+        "wins": 38,
+        "losses": 10,
+        "win_rate": 0.7917
+      },
+      {
+        "entity": "seeker:scripted",
+        "elo": 1805.2,
+        "games": 48,
+        "wins": 22,
+        "losses": 26,
+        "win_rate": 0.4583
+      },
+      {
+        "entity": "seeker:random",
+        "elo": 1156.2,
+        "games": 48,
+        "wins": 2,
+        "losses": 46,
+        "win_rate": 0.0417
+      },
+      {
+        "entity": "seeker:ppo_sp",
+        "elo": 973.2,
+        "games": 48,
+        "wins": 0,
+        "losses": 48,
+        "win_rate": 0.0
+      },
+      {
+        "entity": "seeker:ppo_stage1",
+        "elo": 965.6,
+        "games": 48,
+        "wins": 0,
+        "losses": 48,
+        "win_rate": 0.0
+      },
+      {
+        "entity": "seeker:bc",
+        "elo": 957.3,
+        "games": 48,
+        "wins": 0,
+        "losses": 48,
+        "win_rate": 0.0
+      },
+      {
+        "entity": "seeker:mixed_random",
+        "elo": 948.1,
+        "games": 48,
+        "wins": 0,
+        "losses": 48,
+        "win_rate": 0.0
+      }
+    ],
+    "matches": [
+      {
+        "hider": "scripted",
+        "seeker": "scripted",
+        "episodes": 8,
+        "hider_wins": 2,
+        "seeker_wins": 6,
+        "hider_win_rate": 0.25,
+        "hider_win_ci95": 0.3208,
+        "mean_captures": 4.25
+      },
+      {
+        "hider": "scripted",
+        "seeker": "random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 1.25
+      },
+      {
+        "hider": "scripted",
+        "seeker": "mixed_random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.125
+      },
+      {
+        "hider": "scripted",
+        "seeker": "bc",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.0
+      },
+      {
+        "hider": "scripted",
+        "seeker": "ppo_stage1",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.0
+      },
+      {
+        "hider": "scripted",
+        "seeker": "ppo_sp",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.5
+      },
+      {
+        "hider": "random",
+        "seeker": "scripted",
+        "episodes": 8,
+        "hider_wins": 0,
+        "seeker_wins": 8,
+        "hider_win_rate": 0.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 5.0
+      },
+      {
+        "hider": "random",
+        "seeker": "random",
+        "episodes": 8,
+        "hider_wins": 6,
+        "seeker_wins": 2,
+        "hider_win_rate": 0.75,
+        "hider_win_ci95": 0.3208,
+        "mean_captures": 3.375
+      },
+      {
+        "hider": "random",
+        "seeker": "mixed_random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 2.75
+      },
+      {
+        "hider": "random",
+        "seeker": "bc",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 1.75
+      },
+      {
+        "hider": "random",
+        "seeker": "ppo_stage1",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 1.5
+      },
+      {
+        "hider": "random",
+        "seeker": "ppo_sp",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 2.625
+      },
+      {
+        "hider": "mixed_random",
+        "seeker": "scripted",
+        "episodes": 8,
+        "hider_wins": 0,
+        "seeker_wins": 8,
+        "hider_win_rate": 0.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 5.0
+      },
+      {
+        "hider": "mixed_random",
+        "seeker": "random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 2.875
+      },
+      {
+        "hider": "mixed_random",
+        "seeker": "mixed_random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 1.5
+      },
+      {
+        "hider": "mixed_random",
+        "seeker": "bc",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.875
+      },
+      {
+        "hider": "mixed_random",
+        "seeker": "ppo_stage1",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 1.125
+      },
+      {
+        "hider": "mixed_random",
+        "seeker": "ppo_sp",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 1.625
+      },
+      {
+        "hider": "bc",
+        "seeker": "scripted",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 1.25
+      },
+      {
+        "hider": "bc",
+        "seeker": "random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 1.875
+      },
+      {
+        "hider": "bc",
+        "seeker": "mixed_random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.625
+      },
+      {
+        "hider": "bc",
+        "seeker": "bc",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.0
+      },
+      {
+        "hider": "bc",
+        "seeker": "ppo_stage1",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.0
+      },
+      {
+        "hider": "bc",
+        "seeker": "ppo_sp",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.375
+      },
+      {
+        "hider": "ppo_stage1",
+        "seeker": "scripted",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.75
+      },
+      {
+        "hider": "ppo_stage1",
+        "seeker": "random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 1.875
+      },
+      {
+        "hider": "ppo_stage1",
+        "seeker": "mixed_random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.375
+      },
+      {
+        "hider": "ppo_stage1",
+        "seeker": "bc",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.0
+      },
+      {
+        "hider": "ppo_stage1",
+        "seeker": "ppo_stage1",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.0
+      },
+      {
+        "hider": "ppo_stage1",
+        "seeker": "ppo_sp",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.5
+      },
+      {
+        "hider": "ppo_sp",
+        "seeker": "scripted",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.5
+      },
+      {
+        "hider": "ppo_sp",
+        "seeker": "random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 1.125
+      },
+      {
+        "hider": "ppo_sp",
+        "seeker": "mixed_random",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.25
+      },
+      {
+        "hider": "ppo_sp",
+        "seeker": "bc",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.0
+      },
+      {
+        "hider": "ppo_sp",
+        "seeker": "ppo_stage1",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.0
+      },
+      {
+        "hider": "ppo_sp",
+        "seeker": "ppo_sp",
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "hider_win_rate": 1.0,
+        "hider_win_ci95": 0.0,
+        "mean_captures": 0.75
+      }
+    ],
+    "wall_seconds": 390.55
+  },
+  "webots": {
+    "ok": true,
+    "mode": "episodes",
+    "policies": {
+      "hider": {
+        "requested": "data/train/sp_comm/exports/final_hider.npz",
+        "resolved": "neural:mappo_sp_comm_final:final_hider.npz"
+      },
+      "seeker": {
+        "requested": "data/train/sp_comm/exports/final_seeker.npz",
+        "resolved": "neural:mappo_sp_comm_final:final_seeker.npz"
+      }
+    },
+    "aggregate": {
+      "episodes_completed": 3,
+      "episodes_requested": 3,
+      "hider_wins": 3,
+      "seeker_wins": 0,
+      "mean_steps": 320.0,
+      "mean_captures": 0.3333333333333333,
+      "mean_alive_hiders": 4.333333333333333,
+      "mean_hider_return": 0.830113,
+      "mean_seeker_return": -0.830113,
+      "total_mortify_casts": 0,
+      "total_stacks": 0,
+      "total_deployments": 0,
+      "total_ladder_climbs": 0,
+      "total_jumps": 0,
+      "total_ramp_jumps": 0,
+      "total_messages_sent": 5652,
+      "total_messages_delivered": 10159,
+      "total_seeker_blocked_attempts": 0
+    },
+    "timing": {
+      "wall_seconds": 80.334,
+      "sim_time_start_s": 0.0,
+      "sim_time_end_s": 240.025,
+      "sim_seconds": 240.025,
+      "wall_per_sim_second": 0.3347,
+      "control_steps_total": 960,
+      "basic_steps_total": 9601,
+      "basic_timestep_ms": 25,
+      "control_basic_steps": 10
+    },
+    "world_checks": {
+      "ok": true,
+      "joints_driven": true
+    },
+    "missing_actions": 0,
+    "warnings": [],
+    "dataset_file_count": 8,
+    "episodes": [
+      {
+        "episode_id": 0,
+        "hiders": 5,
+        "seekers": 5,
+        "winner": "hider",
+        "steps": 320,
+        "captures": 0,
+        "alive_hiders": 5,
+        "hider_return": 0.9377,
+        "seeker_return": -0.9377,
+        "mortify_casts": 0,
+        "stacks": 0,
+        "deployments": 0,
+        "ladder_climbs": 0,
+        "jumps": 0,
+        "ramp_jumps": 0,
+        "messages_sent": 2329,
+        "messages_delivered": 4232,
+        "wall_seconds": 27.674
+      },
+      {
+        "episode_id": 1,
+        "hiders": 4,
+        "seekers": 4,
+        "winner": "hider",
+        "steps": 320,
+        "captures": 0,
+        "alive_hiders": 4,
+        "hider_return": 0.8755,
+        "seeker_return": -0.8755,
+        "mortify_casts": 0,
+        "stacks": 0,
+        "deployments": 0,
+        "ladder_climbs": 0,
+        "jumps": 0,
+        "ramp_jumps": 0,
+        "messages_sent": 1250,
+        "messages_delivered": 2209,
+        "wall_seconds": 24.424
+      },
+      {
+        "episode_id": 2,
+        "hiders": 5,
+        "seekers": 5,
+        "winner": "hider",
+        "steps": 320,
+        "captures": 1,
+        "alive_hiders": 4,
+        "hider_return": 0.6771,
+        "seeker_return": -0.6771,
+        "mortify_casts": 0,
+        "stacks": 0,
+        "deployments": 0,
+        "ladder_climbs": 0,
+        "jumps": 0,
+        "ramp_jumps": 0,
+        "messages_sent": 2073,
+        "messages_delivered": 3718,
+        "wall_seconds": 27.619
+      }
+    ]
+  },
+  "roles": {
+    "ppo_sp": {
+      "tag": "ppo_sp",
+      "run_dir": "C:\\Users\\HP\\Documents\\Webots\\pedestrian-hide-and-seek\\data\\webots_runs\\roles_sp",
+      "episodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "teams": {
+        "hider": {
+          "n_agents": 33,
+          "k": 3,
+          "silhouette": 0.6253,
+          "label_counts": {
+            "corner_camper": 25,
+            "runner": 5,
+            "wanderer": 3
+          },
+          "clusters": [
+            {
+              "cluster": 0,
+              "label": "runner",
+              "n": 5,
+              "centroid": {
+                "path_len": 7.891,
+                "mean_speed": 0.0986,
+                "still_frac": 0.9279,
+                "zone_frac": 0.0082,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 1.0,
+                "close_frac": 0.0
+              },
+              "z": {
+                "path_len": 2.237,
+                "mean_speed": 2.237,
+                "still_frac": -2.193,
+                "zone_frac": -0.569,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.932,
+                "close_frac": -0.318
+              }
+            },
+            {
+              "cluster": 1,
+              "label": "corner_camper",
+              "n": 25,
+              "centroid": {
+                "path_len": 1.8748,
+                "mean_speed": 0.0235,
+                "still_frac": 0.9831,
+                "zone_frac": 0.3268,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.434,
+                "close_frac": 0.0004
+              },
+              "z": {
+                "path_len": -0.474,
+                "mean_speed": -0.474,
+                "still_frac": 0.494,
+                "zone_frac": 0.182,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": -0.298,
+                "close_frac": -0.316
+              }
+            },
+            {
+              "cluster": 2,
+              "label": "wanderer",
+              "n": 3,
+              "centroid": {
+                "path_len": 3.4237,
+                "mean_speed": 0.0428,
+                "still_frac": 0.9634,
+                "zone_frac": 0.0094,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 1.0,
+                "close_frac": 0.8104
+              },
+              "z": {
+                "path_len": 0.224,
+                "mean_speed": 0.224,
+                "still_frac": -0.464,
+                "zone_frac": -0.566,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.932,
+                "close_frac": 3.162
+              }
+            }
+          ],
+          "slot_label_distribution": {
+            "hider_1": {
+              "corner_camper": 8
+            },
+            "hider_2": {
+              "corner_camper": 8
+            },
+            "hider_3": {
+              "runner": 5,
+              "corner_camper": 3
+            },
+            "hider_4": {
+              "corner_camper": 3,
+              "wanderer": 3
+            },
+            "hider_5": {
+              "corner_camper": 3
+            }
+          }
+        },
+        "seeker": {
+          "n_agents": 33,
+          "k": 3,
+          "silhouette": 0.3948,
+          "label_counts": {
+            "loiterer": 18,
+            "sweeper": 11,
+            "breacher": 4
+          },
+          "clusters": [
+            {
+              "cluster": 0,
+              "label": "loiterer",
+              "n": 18,
+              "centroid": {
+                "path_len": 3.295,
+                "mean_speed": 0.0412,
+                "still_frac": 0.9725,
+                "zone_frac": 0.0002,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 1.5,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.4958,
+                "close_frac": 0.0016,
+                "captures": 0.0
+              },
+              "z": {
+                "path_len": -0.678,
+                "mean_speed": -0.678,
+                "still_frac": 0.668,
+                "zone_frac": -0.254,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": -0.529,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": -0.589,
+                "close_frac": -0.37,
+                "captures": 0.0
+              }
+            },
+            {
+              "cluster": 1,
+              "label": "breacher",
+              "n": 4,
+              "centroid": {
+                "path_len": 5.5533,
+                "mean_speed": 0.0694,
+                "still_frac": 0.9537,
+                "zone_frac": 0.0,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 5.75,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 1.0,
+                "close_frac": 0.8008,
+                "captures": 0.0
+              },
+              "z": {
+                "path_len": 0.223,
+                "mean_speed": 0.223,
+                "still_frac": -0.169,
+                "zone_frac": -0.255,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.832,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.713,
+                "close_frac": 2.691,
+                "captures": 0.0
+              }
+            },
+            {
+              "cluster": 2,
+              "label": "sweeper",
+              "n": 11,
+              "centroid": {
+                "path_len": 7.5737,
+                "mean_speed": 0.0947,
+                "still_frac": 0.9344,
+                "zone_frac": 0.1406,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 4.9091,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.9966,
+                "close_frac": 0.0008,
+                "captures": 0.0
+              },
+              "z": {
+                "path_len": 1.028,
+                "mean_speed": 1.028,
+                "still_frac": -1.032,
+                "zone_frac": 0.508,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.562,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.704,
+                "close_frac": -0.373,
+                "captures": 0.0
+              }
+            }
+          ],
+          "slot_label_distribution": {
+            "seeker_1": {
+              "loiterer": 8
+            },
+            "seeker_2": {
+              "loiterer": 6,
+              "sweeper": 1,
+              "breacher": 1
+            },
+            "seeker_3": {
+              "sweeper": 5,
+              "loiterer": 2,
+              "breacher": 1
+            },
+            "seeker_4": {
+              "sweeper": 5,
+              "breacher": 1
+            },
+            "seeker_5": {
+              "loiterer": 2,
+              "breacher": 1
+            }
+          }
+        }
+      }
+    },
+    "scripted": {
+      "tag": "scripted",
+      "run_dir": "C:\\Users\\HP\\Documents\\Webots\\pedestrian-hide-and-seek\\data\\webots_runs\\roles_scripted",
+      "episodes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "teams": {
+        "hider": {
+          "n_agents": 21,
+          "k": 3,
+          "silhouette": 0.3198,
+          "label_counts": {
+            "fortifier": 18,
+            "loft_denizen": 1,
+            "runner": 2
+          },
+          "clusters": [
+            {
+              "cluster": 0,
+              "label": "fortifier",
+              "n": 18,
+              "centroid": {
+                "path_len": 30.9871,
+                "mean_speed": 1.3093,
+                "still_frac": 0.4924,
+                "zone_frac": 0.129,
+                "loft_frac": 0.0,
+                "carry_frac": 0.2537,
+                "prop_ops": 3.8889,
+                "mortify": 0.7222,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.5786,
+                "close_frac": 0.0487
+              },
+              "z": {
+                "path_len": -0.282,
+                "mean_speed": 0.023,
+                "still_frac": 0.148,
+                "zone_frac": 0.004,
+                "loft_frac": -0.224,
+                "carry_frac": 0.048,
+                "prop_ops": -0.136,
+                "mortify": 0.013,
+                "jumps": 0.0,
+                "climbs": -0.224,
+                "msg_rate": -0.125,
+                "close_frac": -0.161
+              }
+            },
+            {
+              "cluster": 1,
+              "label": "runner",
+              "n": 2,
+              "centroid": {
+                "path_len": 118.281,
+                "mean_speed": 1.4785,
+                "still_frac": 0.0172,
+                "zone_frac": 0.0563,
+                "loft_frac": 0.0,
+                "carry_frac": 0.089,
+                "prop_ops": 7.5,
+                "mortify": 1.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 1.0,
+                "close_frac": 0.2828
+              },
+              "z": {
+                "path_len": 2.897,
+                "mean_speed": 0.673,
+                "still_frac": -1.465,
+                "zone_frac": -0.696,
+                "loft_frac": -0.224,
+                "carry_frac": -0.811,
+                "prop_ops": 1.273,
+                "mortify": 0.455,
+                "jumps": 0.0,
+                "climbs": -0.224,
+                "msg_rate": 1.26,
+                "close_frac": 1.676
+              }
+            },
+            {
+              "cluster": 2,
+              "label": "loft_denizen",
+              "n": 1,
+              "centroid": {
+                "path_len": 18.949,
+                "mean_speed": 0.8422,
+                "still_frac": 0.5285,
+                "zone_frac": 0.2667,
+                "loft_frac": 0.2667,
+                "carry_frac": 0.3889,
+                "prop_ops": 4.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 1.0,
+                "msg_rate": 0.5323,
+                "close_frac": 0.0111
+              },
+              "z": {
+                "path_len": -0.72,
+                "mean_speed": -1.769,
+                "still_frac": 0.27,
+                "zone_frac": 1.328,
+                "loft_frac": 4.472,
+                "carry_frac": 0.753,
+                "prop_ops": -0.093,
+                "mortify": -1.137,
+                "jumps": 0.0,
+                "climbs": 4.472,
+                "msg_rate": -0.277,
+                "close_frac": -0.456
+              }
+            }
+          ],
+          "slot_label_distribution": {
+            "hider_1": {
+              "fortifier": 5
+            },
+            "hider_2": {
+              "fortifier": 3,
+              "runner": 2
+            },
+            "hider_3": {
+              "fortifier": 5
+            },
+            "hider_4": {
+              "fortifier": 4
+            },
+            "hider_5": {
+              "loft_denizen": 1,
+              "fortifier": 1
+            }
+          }
+        },
+        "seeker": {
+          "n_agents": 21,
+          "k": 3,
+          "silhouette": 0.2955,
+          "label_counts": {
+            "closer": 11,
+            "chaser": 2,
+            "breacher": 8
+          },
+          "clusters": [
+            {
+              "cluster": 0,
+              "label": "chaser",
+              "n": 2,
+              "centroid": {
+                "path_len": 95.4125,
+                "mean_speed": 1.1926,
+                "still_frac": 0.2963,
+                "zone_frac": 0.4265,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.5,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.8469,
+                "close_frac": 0.3422,
+                "captures": 0.5
+              },
+              "z": {
+                "path_len": 0.791,
+                "mean_speed": 0.664,
+                "still_frac": -0.654,
+                "zone_frac": 2.69,
+                "loft_frac": -0.224,
+                "carry_frac": 0.0,
+                "prop_ops": -0.839,
+                "blocked": -0.583,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": -0.306,
+                "msg_rate": 1.297,
+                "close_frac": 2.431,
+                "captures": -0.462
+              }
+            },
+            {
+              "cluster": 1,
+              "label": "breacher",
+              "n": 8,
+              "centroid": {
+                "path_len": 105.8197,
+                "mean_speed": 1.3227,
+                "still_frac": 0.2179,
+                "zone_frac": 0.0262,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 4.5,
+                "blocked": 0.75,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.4676,
+                "close_frac": 0.0109,
+                "captures": 0.625
+              },
+              "z": {
+                "path_len": 1.038,
+                "mean_speed": 1.024,
+                "still_frac": -1.023,
+                "zone_frac": -0.464,
+                "loft_frac": -0.224,
+                "carry_frac": 0.0,
+                "prop_ops": 0.614,
+                "blocked": 0.565,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": -0.306,
+                "msg_rate": -0.067,
+                "close_frac": -0.395,
+                "captures": -0.3
+              }
+            },
+            {
+              "cluster": 2,
+              "label": "closer",
+              "n": 11,
+              "centroid": {
+                "path_len": 24.2938,
+                "mean_speed": 0.6399,
+                "still_frac": 0.6189,
+                "zone_frac": 0.0658,
+                "loft_frac": 0.0051,
+                "carry_frac": 0.0,
+                "prop_ops": 2.0,
+                "blocked": 0.1818,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.2727,
+                "msg_rate": 0.4344,
+                "close_frac": 0.0391,
+                "captures": 1.0909
+              },
+              "z": {
+                "path_len": -0.899,
+                "mean_speed": -0.865,
+                "still_frac": 0.863,
+                "zone_frac": -0.152,
+                "loft_frac": 0.203,
+                "carry_frac": 0.0,
+                "prop_ops": -0.294,
+                "blocked": -0.305,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.278,
+                "msg_rate": -0.187,
+                "close_frac": -0.155,
+                "captures": 0.302
+              }
+            }
+          ],
+          "slot_label_distribution": {
+            "seeker_1": {
+              "closer": 3,
+              "chaser": 1,
+              "breacher": 1
+            },
+            "seeker_2": {
+              "breacher": 3,
+              "closer": 2
+            },
+            "seeker_3": {
+              "closer": 2,
+              "breacher": 2,
+              "chaser": 1
+            },
+            "seeker_4": {
+              "closer": 3,
+              "breacher": 1
+            },
+            "seeker_5": {
+              "closer": 1,
+              "breacher": 1
+            }
+          }
+        }
+      }
+    },
+    "showcase": {
+      "tag": "showcase",
+      "run_dir": "C:\\Users\\HP\\Documents\\Webots\\pedestrian-hide-and-seek\\data\\webots_runs\\final_showcase",
+      "episodes": [
+        0,
+        1,
+        2
+      ],
+      "teams": {
+        "hider": {
+          "n_agents": 14,
+          "k": 3,
+          "silhouette": 0.4715,
+          "label_counts": {
+            "corner_camper": 10,
+            "runner": 3,
+            "wanderer": 1
+          },
+          "clusters": [
+            {
+              "cluster": 0,
+              "label": "runner",
+              "n": 3,
+              "centroid": {
+                "path_len": 6.3633,
+                "mean_speed": 0.1514,
+                "still_frac": 0.9415,
+                "zone_frac": 0.0174,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 1.0,
+                "close_frac": 0.0
+              },
+              "z": {
+                "path_len": 1.612,
+                "mean_speed": 1.564,
+                "still_frac": -1.572,
+                "zone_frac": -0.506,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.791,
+                "close_frac": -0.284
+              }
+            },
+            {
+              "cluster": 1,
+              "label": "corner_camper",
+              "n": 10,
+              "centroid": {
+                "path_len": 1.7314,
+                "mean_speed": 0.0216,
+                "still_frac": 0.9837,
+                "zone_frac": 0.3056,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.4997,
+                "close_frac": 0.0019
+              },
+              "z": {
+                "path_len": -0.538,
+                "mean_speed": -0.468,
+                "still_frac": 0.555,
+                "zone_frac": 0.204,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": -0.316,
+                "close_frac": -0.275
+              }
+            },
+            {
+              "cluster": 2,
+              "label": "wanderer",
+              "n": 1,
+              "centroid": {
+                "path_len": 4.063,
+                "mean_speed": 0.0508,
+                "still_frac": 0.9561,
+                "zone_frac": 0.0094,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 1.0,
+                "close_frac": 0.8125
+              },
+              "z": {
+                "path_len": 0.544,
+                "mean_speed": -0.012,
+                "still_frac": -0.835,
+                "zone_frac": -0.525,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 0.0,
+                "mortify": 0.0,
+                "jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.791,
+                "close_frac": 3.605
+              }
+            }
+          ],
+          "slot_label_distribution": {
+            "hider_1": {
+              "corner_camper": 3
+            },
+            "hider_2": {
+              "corner_camper": 3
+            },
+            "hider_3": {
+              "runner": 3
+            },
+            "hider_4": {
+              "corner_camper": 2,
+              "wanderer": 1
+            },
+            "hider_5": {
+              "corner_camper": 2
+            }
+          }
+        },
+        "seeker": {
+          "n_agents": 14,
+          "k": 3,
+          "silhouette": 0.3388,
+          "label_counts": {
+            "prop_handler": 10,
+            "sweeper": 3,
+            "breacher": 1
+          },
+          "clusters": [
+            {
+              "cluster": 0,
+              "label": "prop_handler",
+              "n": 10,
+              "centroid": {
+                "path_len": 4.9885,
+                "mean_speed": 0.0624,
+                "still_frac": 0.957,
+                "zone_frac": 0.0,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 2.5,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.7556,
+                "close_frac": 0.0016,
+                "captures": 0.0
+              },
+              "z": {
+                "path_len": -0.321,
+                "mean_speed": -0.321,
+                "still_frac": 0.307,
+                "zone_frac": -0.408,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": -0.53,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": -0.209,
+                "close_frac": -0.277,
+                "captures": -0.277
+              }
+            },
+            {
+              "cluster": 1,
+              "label": "sweeper",
+              "n": 3,
+              "centroid": {
+                "path_len": 8.8653,
+                "mean_speed": 0.1108,
+                "still_frac": 0.9227,
+                "zone_frac": 0.5167,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 7.0,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.999,
+                "close_frac": 0.001,
+                "captures": 0.3333
+              },
+              "z": {
+                "path_len": 1.178,
+                "mean_speed": 1.178,
+                "still_frac": -1.203,
+                "zone_frac": 1.497,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 1.325,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.521,
+                "close_frac": -0.279,
+                "captures": 1.017
+              }
+            },
+            {
+              "cluster": 2,
+              "label": "breacher",
+              "n": 1,
+              "centroid": {
+                "path_len": 4.976,
+                "mean_speed": 0.0622,
+                "still_frac": 0.9624,
+                "zone_frac": 0.0,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 7.0,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 1.0,
+                "close_frac": 0.8125,
+                "captures": 0.0
+              },
+              "z": {
+                "path_len": -0.326,
+                "mean_speed": -0.326,
+                "still_frac": 0.542,
+                "zone_frac": -0.408,
+                "loft_frac": 0.0,
+                "carry_frac": 0.0,
+                "prop_ops": 1.325,
+                "blocked": 0.0,
+                "jumps": 0.0,
+                "ramp_jumps": 0.0,
+                "climbs": 0.0,
+                "msg_rate": 0.524,
+                "close_frac": 3.605,
+                "captures": -0.277
+              }
+            }
+          ],
+          "slot_label_distribution": {
+            "seeker_1": {
+              "prop_handler": 2,
+              "sweeper": 1
+            },
+            "seeker_2": {
+              "prop_handler": 3
+            },
+            "seeker_3": {
+              "prop_handler": 3
+            },
+            "seeker_4": {
+              "sweeper": 2,
+              "breacher": 1
+            },
+            "seeker_5": {
+              "prop_handler": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  "creativity": {
+    "schema": "pedestrian_creativity_v1",
+    "definition": "Behavioural build/tool-use repertoire counted from rules-engine events and per-episode counters; no hand-coded roles or bonuses.",
+    "webots": {
+      "final_showcase": {
+        "schema": "pedestrian_arena_webots_run_v1",
+        "ok": true,
+        "policies": {
+          "hider": "neural:mappo_sp_comm_final:final_hider.npz",
+          "seeker": "neural:mappo_sp_comm_final:final_seeker.npz"
+        },
+        "seed": 0,
+        "episodes": 3,
+        "hider_wins": 3,
+        "seeker_wins": 0,
+        "steps_rows": 960,
+        "event_totals": {
+          "mortify": 0,
+          "deploy": 0,
+          "stack": 0,
+          "push": 53,
+          "grab": 0,
+          "drop": 0,
+          "ramp_jump": 0,
+          "ladder_climb": 0,
+          "blocked_attempt": 0,
+          "capture": 1
+        },
+        "event_per_episode": {
+          "mortify": 0.0,
+          "deploy": 0.0,
+          "stack": 0.0,
+          "push": 17.667,
+          "grab": 0.0,
+          "drop": 0.0,
+          "ramp_jump": 0.0,
+          "ladder_climb": 0.0,
+          "blocked_attempt": 0.0,
+          "capture": 0.333
+        },
+        "episode_counter_means": {
+          "mortify_casts": 0.0,
+          "stacks": 0.0,
+          "deployments": 0.0,
+          "ladder_climbs": 0.0,
+          "jumps": 0.0,
+          "ramp_jumps": 0.0,
+          "messages_sent": 1884.0,
+          "messages_delivered": 3386.3333
+        },
+        "distinct_props_by_event": {
+          "mortify": 0,
+          "deploy": 0,
+          "stack": 0,
+          "push": 9,
+          "grab": 0,
+          "drop": 0
+        },
+        "distinct_prop_types_by_event": {},
+        "all_distinct_prop_types_touched": 0
+      },
+      "roles_scripted": {
+        "schema": "pedestrian_arena_webots_run_v1",
+        "ok": true,
+        "policies": {
+          "hider": "scripted",
+          "seeker": "scripted"
+        },
+        "seed": 3,
+        "episodes": 5,
+        "hider_wins": 3,
+        "seeker_wins": 2,
+        "steps_rows": 1162,
+        "event_totals": {
+          "mortify": 15,
+          "deploy": 5,
+          "stack": 19,
+          "push": 59,
+          "grab": 35,
+          "drop": 35,
+          "ramp_jump": 0,
+          "ladder_climb": 4,
+          "blocked_attempt": 8,
+          "capture": 18
+        },
+        "event_per_episode": {
+          "mortify": 3.0,
+          "deploy": 1.0,
+          "stack": 3.8,
+          "push": 11.8,
+          "grab": 7.0,
+          "drop": 7.0,
+          "ramp_jump": 0.0,
+          "ladder_climb": 0.8,
+          "blocked_attempt": 1.6,
+          "capture": 3.6
+        },
+        "episode_counter_means": {
+          "mortify_casts": 3.0,
+          "stacks": 3.8,
+          "deployments": 1.0,
+          "ladder_climbs": 0.8,
+          "jumps": 0.0,
+          "ramp_jumps": 0.0,
+          "messages_sent": 1026.4,
+          "messages_delivered": 1741.2
+        },
+        "distinct_props_by_event": {
+          "mortify": 7,
+          "deploy": 3,
+          "stack": 4,
+          "push": 9,
+          "grab": 10,
+          "drop": 10
+        },
+        "distinct_prop_types_by_event": {
+          "mortify": [
+            "cone",
+            "heavy_crate",
+            "ladder",
+            "light_crate",
+            "ramp"
+          ],
+          "deploy": [
+            "ladder",
+            "ramp"
+          ],
+          "grab": [
+            "heavy_crate",
+            "ladder",
+            "light_crate",
+            "ramp"
+          ],
+          "drop": [
+            "heavy_crate",
+            "ladder",
+            "light_crate",
+            "ramp"
+          ]
+        },
+        "all_distinct_prop_types_touched": 5
+      },
+      "roles_sp": {
+        "schema": "pedestrian_arena_webots_run_v1",
+        "ok": true,
+        "policies": {
+          "hider": "neural:mappo_sp_comm_final:final_hider.npz",
+          "seeker": "neural:mappo_sp_comm_final:final_seeker.npz"
+        },
+        "seed": 0,
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "steps_rows": 2560,
+        "event_totals": {
+          "mortify": 0,
+          "deploy": 0,
+          "stack": 0,
+          "push": 104,
+          "grab": 0,
+          "drop": 0,
+          "ramp_jump": 0,
+          "ladder_climb": 0,
+          "blocked_attempt": 0,
+          "capture": 0
+        },
+        "event_per_episode": {
+          "mortify": 0.0,
+          "deploy": 0.0,
+          "stack": 0.0,
+          "push": 13.0,
+          "grab": 0.0,
+          "drop": 0.0,
+          "ramp_jump": 0.0,
+          "ladder_climb": 0.0,
+          "blocked_attempt": 0.0,
+          "capture": 0.0
+        },
+        "episode_counter_means": {
+          "mortify_casts": 0.0,
+          "stacks": 0.0,
+          "deployments": 0.0,
+          "ladder_climbs": 0.0,
+          "jumps": 0.0,
+          "ramp_jumps": 0.0,
+          "messages_sent": 1516.375,
+          "messages_delivered": 2558.625
+        },
+        "distinct_props_by_event": {
+          "mortify": 0,
+          "deploy": 0,
+          "stack": 0,
+          "push": 8,
+          "grab": 0,
+          "drop": 0
+        },
+        "distinct_prop_types_by_event": {},
+        "all_distinct_prop_types_touched": 0
+      }
+    },
+    "fastenv": {
+      "fastenv_ppo_sp": {
+        "schema": "pedestrian_fastenv_dataset_v1",
+        "policies": {
+          "hider": "neural:mappo_sp_comm_final:final_hider.npz",
+          "seeker": "neural:mappo_sp_comm_final:final_seeker.npz"
+        },
+        "config": {
+          "episodes": 32,
+          "seed": 1,
+          "team_sizes": "5,5;4,4;3,3",
+          "comm": true,
+          "stochastic": true,
+          "randomize": true,
+          "max_steps": 320
+        },
+        "episodes": 32,
+        "hider_wins": 9,
+        "seeker_wins": 23,
+        "decision_steps_per_team": 7483,
+        "counter_means": {
+          "captures": 3.75,
+          "mortify_casts": 5.1562,
+          "stacks": 8.7188,
+          "deployments": 0.0,
+          "ladder_climbs": 0.0,
+          "jumps": 88.1562,
+          "ramp_jumps": 0.0,
+          "messages_sent": 1023.9688,
+          "messages_delivered": 1630.4688
+        },
+        "episodes_with_mortify": 32,
+        "episodes_with_deploy": 0,
+        "episodes_with_stack": 32,
+        "episodes_with_ladder_climb": 0,
+        "episodes_with_ramp_jump": 0,
+        "episodes_with_messages": 32
+      },
+      "fastenv_ppo_sp_det": {
+        "schema": "pedestrian_fastenv_dataset_v1",
+        "policies": {
+          "hider": "neural:mappo_sp_comm_final:final_hider.npz",
+          "seeker": "neural:mappo_sp_comm_final:final_seeker.npz"
+        },
+        "config": {
+          "episodes": 8,
+          "seed": 1,
+          "team_sizes": "5,5;4,4;3,3",
+          "comm": true,
+          "stochastic": false,
+          "randomize": true,
+          "max_steps": 320
+        },
+        "episodes": 8,
+        "hider_wins": 8,
+        "seeker_wins": 0,
+        "decision_steps_per_team": 2560,
+        "counter_means": {
+          "captures": 0.625,
+          "mortify_casts": 0.0,
+          "stacks": 0.0,
+          "deployments": 0.0,
+          "ladder_climbs": 0.0,
+          "jumps": 0.0,
+          "ramp_jumps": 0.0,
+          "messages_sent": 1300.75,
+          "messages_delivered": 1995.875
+        },
+        "episodes_with_mortify": 0,
+        "episodes_with_deploy": 0,
+        "episodes_with_stack": 0,
+        "episodes_with_ladder_climb": 0,
+        "episodes_with_ramp_jump": 0,
+        "episodes_with_messages": 8
+      },
+      "fastenv_scripted": {
+        "schema": "pedestrian_fastenv_dataset_v1",
+        "policies": {
+          "hider": "scripted",
+          "seeker": "scripted"
+        },
+        "config": {
+          "episodes": 16,
+          "seed": 0,
+          "team_sizes": "5,5;4,4;3,3",
+          "comm": true,
+          "stochastic": false,
+          "randomize": true,
+          "max_steps": 320
+        },
+        "episodes": 16,
+        "hider_wins": 11,
+        "seeker_wins": 5,
+        "decision_steps_per_team": 4279,
+        "counter_means": {
+          "captures": 2.8125,
+          "mortify_casts": 3.0625,
+          "stacks": 4.1875,
+          "deployments": 0.875,
+          "ladder_climbs": 1.75,
+          "jumps": 0.0,
+          "ramp_jumps": 0.0,
+          "messages_sent": 1233.9375,
+          "messages_delivered": 2381.125
+        },
+        "episodes_with_mortify": 16,
+        "episodes_with_deploy": 12,
+        "episodes_with_stack": 16,
+        "episodes_with_ladder_climb": 11,
+        "episodes_with_ramp_jump": 0,
+        "episodes_with_messages": 16
+      }
+    },
+    "eval_matrix": {
+      "comm": {
+        "config": {
+          "episodes": 16,
+          "seed": 0,
+          "team_sizes": [
+            5,
+            5
+          ],
+          "comm": true,
+          "deterministic": true,
+          "batch": 8,
+          "randomize": true,
+          "workers": 3
+        },
+        "cells": [
+          {
+            "hider": "scripted",
+            "seeker": "scripted",
+            "episodes": 16,
+            "hider_win_rate": 0.5,
+            "mean_captures": 4.125,
+            "mean_mortify_casts": 3.75,
+            "mean_stacks": 7.6875,
+            "mean_deployments": 1.125,
+            "mean_ladder_climbs": 2.75,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1230.3125,
+            "mean_messages_delivered": 3091.3125,
+            "mean_seeker_blocked_attempts": 2.875,
+            "mean_conceal_steps": 270.8125
+          },
+          {
+            "hider": "scripted",
+            "seeker": "random",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.25,
+            "mean_mortify_casts": 7.875,
+            "mean_stacks": 22.1875,
+            "mean_deployments": 3.25,
+            "mean_ladder_climbs": 2.3125,
+            "mean_jumps": 258.625,
+            "mean_ramp_jumps": 0.375,
+            "mean_messages_sent": 1387.4375,
+            "mean_messages_delivered": 2842.6875,
+            "mean_seeker_blocked_attempts": 0.9375,
+            "mean_conceal_steps": 531.625
+          },
+          {
+            "hider": "scripted",
+            "seeker": "bc",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 3.8125,
+            "mean_stacks": 12.9375,
+            "mean_deployments": 1.25,
+            "mean_ladder_climbs": 0.9375,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2726.0,
+            "mean_messages_delivered": 8287.0625,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 419.3125
+          },
+          {
+            "hider": "scripted",
+            "seeker": "ppo_stage1",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 4.0,
+            "mean_stacks": 4.6875,
+            "mean_deployments": 1.375,
+            "mean_ladder_climbs": 0.9375,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2732.0625,
+            "mean_messages_delivered": 8279.5,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 528.5625
+          },
+          {
+            "hider": "scripted",
+            "seeker": "ppo_sp",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.125,
+            "mean_mortify_casts": 4.875,
+            "mean_stacks": 5.375,
+            "mean_deployments": 1.1875,
+            "mean_ladder_climbs": 0.9375,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2444.9375,
+            "mean_messages_delivered": 6911.5625,
+            "mean_seeker_blocked_attempts": 2.8125,
+            "mean_conceal_steps": 630.0
+          },
+          {
+            "hider": "random",
+            "seeker": "scripted",
+            "episodes": 16,
+            "hider_win_rate": 0.0,
+            "mean_captures": 5.0,
+            "mean_mortify_casts": 4.6875,
+            "mean_stacks": 4.9375,
+            "mean_deployments": 0.1875,
+            "mean_ladder_climbs": 0.3125,
+            "mean_jumps": 93.625,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 368.75,
+            "mean_messages_delivered": 1006.0,
+            "mean_seeker_blocked_attempts": 6.375,
+            "mean_conceal_steps": 162.0625
+          },
+          {
+            "hider": "random",
+            "seeker": "random",
+            "episodes": 16,
+            "hider_win_rate": 0.875,
+            "mean_captures": 3.6875,
+            "mean_mortify_casts": 8.5625,
+            "mean_stacks": 27.1875,
+            "mean_deployments": 0.4375,
+            "mean_ladder_climbs": 0.125,
+            "mean_jumps": 451.75,
+            "mean_ramp_jumps": 0.0625,
+            "mean_messages_sent": 317.625,
+            "mean_messages_delivered": 581.875,
+            "mean_seeker_blocked_attempts": 3.375,
+            "mean_conceal_steps": 379.8125
+          },
+          {
+            "hider": "random",
+            "seeker": "bc",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.75,
+            "mean_mortify_casts": 9.4375,
+            "mean_stacks": 15.875,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 272.375,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1634.8125,
+            "mean_messages_delivered": 5892.1875,
+            "mean_seeker_blocked_attempts": 0.6875,
+            "mean_conceal_steps": 258.375
+          },
+          {
+            "hider": "random",
+            "seeker": "ppo_stage1",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.6875,
+            "mean_mortify_casts": 9.125,
+            "mean_stacks": 15.8125,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 260.9375,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1628.6875,
+            "mean_messages_delivered": 5880.3125,
+            "mean_seeker_blocked_attempts": 1.375,
+            "mean_conceal_steps": 235.8125
+          },
+          {
+            "hider": "random",
+            "seeker": "ppo_sp",
+            "episodes": 16,
+            "hider_win_rate": 0.9375,
+            "mean_captures": 2.0625,
+            "mean_mortify_casts": 8.6875,
+            "mean_stacks": 16.125,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 244.4375,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 984.1875,
+            "mean_messages_delivered": 2841.875,
+            "mean_seeker_blocked_attempts": 3.0,
+            "mean_conceal_steps": 478.375
+          },
+          {
+            "hider": "bc",
+            "seeker": "scripted",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.3125,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2587.875,
+            "mean_messages_delivered": 6515.75,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 39.3125
+          },
+          {
+            "hider": "bc",
+            "seeker": "random",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 2.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 14.25,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 250.25,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1425.4375,
+            "mean_messages_delivered": 3468.1875,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 199.0
+          },
+          {
+            "hider": "bc",
+            "seeker": "bc",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2960.0,
+            "mean_messages_delivered": 9359.875,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 9.25
+          },
+          {
+            "hider": "bc",
+            "seeker": "ppo_stage1",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2959.9375,
+            "mean_messages_delivered": 9242.625,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 8.8125
+          },
+          {
+            "hider": "bc",
+            "seeker": "ppo_sp",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.4375,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2710.0,
+            "mean_messages_delivered": 8060.375,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 105.5625
+          },
+          {
+            "hider": "ppo_stage1",
+            "seeker": "scripted",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.625,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2659.625,
+            "mean_messages_delivered": 7105.375,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 645.625
+          },
+          {
+            "hider": "ppo_stage1",
+            "seeker": "random",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.25,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 16.75,
+            "mean_deployments": 0.125,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 250.0,
+            "mean_ramp_jumps": 0.125,
+            "mean_messages_sent": 1104.9375,
+            "mean_messages_delivered": 2136.8125,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 776.875
+          },
+          {
+            "hider": "ppo_stage1",
+            "seeker": "bc",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2847.6875,
+            "mean_messages_delivered": 7738.5625,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 641.0
+          },
+          {
+            "hider": "ppo_stage1",
+            "seeker": "ppo_stage1",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2823.125,
+            "mean_messages_delivered": 7499.25,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 641.1875
+          },
+          {
+            "hider": "ppo_stage1",
+            "seeker": "ppo_sp",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.375,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2599.75,
+            "mean_messages_delivered": 5465.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 748.5625
+          },
+          {
+            "hider": "ppo_sp",
+            "seeker": "scripted",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.6875,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2124.9375,
+            "mean_messages_delivered": 6651.4375,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 349.625
+          },
+          {
+            "hider": "ppo_sp",
+            "seeker": "random",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.3125,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 12.3125,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 250.25,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 876.8125,
+            "mean_messages_delivered": 2279.9375,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 563.875
+          },
+          {
+            "hider": "ppo_sp",
+            "seeker": "bc",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2392.0,
+            "mean_messages_delivered": 7034.25,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 384.75
+          },
+          {
+            "hider": "ppo_sp",
+            "seeker": "ppo_stage1",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2391.875,
+            "mean_messages_delivered": 7443.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 346.125
+          },
+          {
+            "hider": "ppo_sp",
+            "seeker": "ppo_sp",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.4375,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 2054.5625,
+            "mean_messages_delivered": 4842.25,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 483.5
+          }
+        ]
+      },
+      "nocomm": {
+        "config": {
+          "episodes": 16,
+          "seed": 0,
+          "team_sizes": [
+            5,
+            5
+          ],
+          "comm": false,
+          "deterministic": true,
+          "batch": 8,
+          "randomize": true,
+          "workers": 3
+        },
+        "cells": [
+          {
+            "hider": "scripted",
+            "seeker": "scripted",
+            "episodes": 16,
+            "hider_win_rate": 0.5,
+            "mean_captures": 4.125,
+            "mean_mortify_casts": 3.75,
+            "mean_stacks": 7.6875,
+            "mean_deployments": 1.125,
+            "mean_ladder_climbs": 2.75,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1230.3125,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 2.875,
+            "mean_conceal_steps": 270.8125
+          },
+          {
+            "hider": "scripted",
+            "seeker": "random",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.25,
+            "mean_mortify_casts": 7.875,
+            "mean_stacks": 22.1875,
+            "mean_deployments": 3.25,
+            "mean_ladder_climbs": 2.3125,
+            "mean_jumps": 258.625,
+            "mean_ramp_jumps": 0.375,
+            "mean_messages_sent": 1387.4375,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.9375,
+            "mean_conceal_steps": 531.625
+          },
+          {
+            "hider": "scripted",
+            "seeker": "bc",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 3.8125,
+            "mean_stacks": 12.9375,
+            "mean_deployments": 1.25,
+            "mean_ladder_climbs": 0.9375,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1366.0,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 419.3125
+          },
+          {
+            "hider": "scripted",
+            "seeker": "ppo_stage1",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 3.9375,
+            "mean_stacks": 4.6875,
+            "mean_deployments": 1.375,
+            "mean_ladder_climbs": 0.9375,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1372.0625,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 503.875
+          },
+          {
+            "hider": "scripted",
+            "seeker": "ppo_sp",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.25,
+            "mean_mortify_casts": 4.8125,
+            "mean_stacks": 4.75,
+            "mean_deployments": 1.125,
+            "mean_ladder_climbs": 0.875,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1317.375,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.75,
+            "mean_conceal_steps": 567.3125
+          },
+          {
+            "hider": "random",
+            "seeker": "scripted",
+            "episodes": 16,
+            "hider_win_rate": 0.0,
+            "mean_captures": 5.0,
+            "mean_mortify_casts": 4.6875,
+            "mean_stacks": 4.9375,
+            "mean_deployments": 0.1875,
+            "mean_ladder_climbs": 0.3125,
+            "mean_jumps": 93.625,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 368.75,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 6.375,
+            "mean_conceal_steps": 162.0625
+          },
+          {
+            "hider": "random",
+            "seeker": "random",
+            "episodes": 16,
+            "hider_win_rate": 0.875,
+            "mean_captures": 3.6875,
+            "mean_mortify_casts": 8.5625,
+            "mean_stacks": 27.1875,
+            "mean_deployments": 0.4375,
+            "mean_ladder_climbs": 0.125,
+            "mean_jumps": 451.75,
+            "mean_ramp_jumps": 0.0625,
+            "mean_messages_sent": 317.625,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 3.375,
+            "mean_conceal_steps": 379.8125
+          },
+          {
+            "hider": "random",
+            "seeker": "bc",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.6875,
+            "mean_mortify_casts": 9.3125,
+            "mean_stacks": 18.875,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 267.1875,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 273.125,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.5,
+            "mean_conceal_steps": 231.0
+          },
+          {
+            "hider": "random",
+            "seeker": "ppo_stage1",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 2.0625,
+            "mean_mortify_casts": 9.0625,
+            "mean_stacks": 16.0,
+            "mean_deployments": 0.3125,
+            "mean_ladder_climbs": 0.125,
+            "mean_jumps": 242.9375,
+            "mean_ramp_jumps": 0.125,
+            "mean_messages_sent": 253.0625,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 1.0,
+            "mean_conceal_steps": 205.125
+          },
+          {
+            "hider": "random",
+            "seeker": "ppo_sp",
+            "episodes": 16,
+            "hider_win_rate": 0.875,
+            "mean_captures": 2.375,
+            "mean_mortify_casts": 8.0,
+            "mean_stacks": 13.5,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 223.25,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 220.1875,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 1.1875,
+            "mean_conceal_steps": 388.625
+          },
+          {
+            "hider": "bc",
+            "seeker": "scripted",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1356.5625,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 21.625
+          },
+          {
+            "hider": "bc",
+            "seeker": "random",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 2.125,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 12.9375,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 249.8125,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 131.4375,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 182.5
+          },
+          {
+            "hider": "bc",
+            "seeker": "bc",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 0.0,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 9.25
+          },
+          {
+            "hider": "bc",
+            "seeker": "ppo_stage1",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 0.0,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 8.875
+          },
+          {
+            "hider": "bc",
+            "seeker": "ppo_sp",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.3125,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 0.0,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 56.8125
+          },
+          {
+            "hider": "ppo_stage1",
+            "seeker": "scripted",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.5625,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1338.625,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 693.9375
+          },
+          {
+            "hider": "ppo_stage1",
+            "seeker": "random",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.75,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 16.4375,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 245.9375,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 135.125,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 812.25
+          },
+          {
+            "hider": "ppo_stage1",
+            "seeker": "bc",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 0.0,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 640.875
+          },
+          {
+            "hider": "ppo_stage1",
+            "seeker": "ppo_stage1",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 0.0,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 640.6875
+          },
+          {
+            "hider": "ppo_stage1",
+            "seeker": "ppo_sp",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.5,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 0.0,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 777.25
+          },
+          {
+            "hider": "ppo_sp",
+            "seeker": "scripted",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.625,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 1307.0625,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 349.125
+          },
+          {
+            "hider": "ppo_sp",
+            "seeker": "random",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 1.1875,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 12.25,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 248.75,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 133.9375,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 581.625
+          },
+          {
+            "hider": "ppo_sp",
+            "seeker": "bc",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 0.0,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 385.1875
+          },
+          {
+            "hider": "ppo_sp",
+            "seeker": "ppo_stage1",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.0,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 0.0,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 346.6875
+          },
+          {
+            "hider": "ppo_sp",
+            "seeker": "ppo_sp",
+            "episodes": 16,
+            "hider_win_rate": 1.0,
+            "mean_captures": 0.4375,
+            "mean_mortify_casts": 0.0,
+            "mean_stacks": 0.0,
+            "mean_deployments": 0.0,
+            "mean_ladder_climbs": 0.0,
+            "mean_jumps": 0.0,
+            "mean_ramp_jumps": 0.0,
+            "mean_messages_sent": 0.0,
+            "mean_messages_delivered": 0.0,
+            "mean_seeker_blocked_attempts": 0.0,
+            "mean_conceal_steps": 431.9375
+          }
+        ]
+      }
+    }
+  }
+}
